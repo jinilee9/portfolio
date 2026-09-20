@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="HandheldFriendly" content="true">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="description" content="법무법인 소온입니다.">
+    <title>법무법인 소온</title>
+
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+</head>
+
+<body>
+    <!-- header영역 -->
+    <header class="site-header" id="siteHeader">
+        <div class="header-inner">
+
+            <!-- 로고 -->
+            <div class="logo">
+                <a href="" aria-label="법무법인 소온 홈" class="logo-cont">
+                    <span class="logo-mark">SO</span>
+                    <span class="logo-text">
+                        <strong class="en">법무법인 소온</strong>
+                    </span>
+                </a>
+            </div>
+
+            <!-- PC GNB -->
+            <nav class="gnb" aria-label="주 메뉴">
+                <ul>
+                    <li>
+                        <a href="">로펌소개</a>
+                        <ul class="submenu">
+                            <li><a href="">검증된 전문성</a></li>
+                            <li><a href="">오시는길</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="">믿음 직한</a>
+                        <ul class="submenu">
+                            <li><a href="">변호사 소개</a></li>
+                        </ul>                        
+
+                    </li>
+                    <li>
+                        <a href="">믿고 보는</a>
+                        <ul class="submenu">
+                            <li><a href="">원고 대표 성공사례</a></li>
+                            <li><a href="">피고 대표 성공사례</a></li>
+                            <li><a href="">웹툰 성공사례</a></li>
+                            <li><a href="">선임 후기</a></li>
+                            <li><a href="">법률 상식</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="">상간 소송 Secret</a>
+                        <ul class="submenu">
+                            <li><a href="">원고 측 Secret</a></li>
+                            <li><a href="">피고 측 Secret</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="">상담신청</a>
+                        <ul class="submenu">
+                            <li><a href="">원고 상담신청</a></li>
+                            <li><a href="">피고 상담신청</a></li>
+                        </ul>
+                    </li>                    
+                </ul>
+            </nav>
+
+            <div class="header-utils">
+                <div class="lang-switch">
+                    <button type="button" class="active" data-lang="KR">KR</button>
+                    <span class="div">|</span>
+                    <button type="button" data-lang="EN">EN</button>
+                </div>
+                <a class="to-main" href="">소온 바로가기</a>
+
+                <button class="hamburger" id="hamburgerBtn" aria-label="메뉴 열기" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 모바일 메뉴 -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="모바일 메뉴">
+        <div class="mobile-nav-inner">
+            <ul class="mobile-gnb">
+                <li>
+                    <div class="mobile-gnb-head">
+                        <a href="">로펌소개</a>
+                        <span class="arrow"></span>
+                    </div>
+                    <ul class="mobile-submenu">
+                        <li><a href="">검증된 전문성</a></li>
+                        <li><a href="">오시는길</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <div class="mobile-gnb-head">
+                        <a href="">믿음 직한</a>
+                        <span class="arrow"></span>
+                    </div>
+                    <ul class="mobile-submenu">
+                        <li><a href="">변호사 소개</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <div class="mobile-gnb-head">
+                        <a href="">믿고 보는</a>
+                        <span class="arrow"></span>
+                    </div>
+                    <ul class="mobile-submenu">
+                        <li><a href="">원고 대표 성공사례</a></li>
+                        <li><a href="">피고 대표 성공사례</a></li>
+                        <li><a href="">웹툰 성공사례</a></li>
+                        <li><a href="">선임 후기</a></li>
+                        <li><a href="">법률 상식</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <div class="mobile-gnb-head">
+                        <a href="">상간 소송 Secret</a>
+                        <span class="arrow"></span>
+                    </div>
+                    <ul class="mobile-submenu">
+                        <li><a href="">원고 측 Secret</a></li>
+                        <li><a href="">피고 측 Secret</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <div class="mobile-gnb-head">
+                        <a href="">상담신청</a>
+                        <span class="arrow"></span>
+                    </div>
+                    <ul class="mobile-submenu">
+                        <li><a href="">원고 상담신청</a></li>
+                        <li><a href="">피고 상담신청</a></li>
+                    </ul>
+                </li>                
+            </ul>
+
+            <div class="mobile-utils">
+                <div class="mobile-lang">
+                    <button type="button" class="active" data-lang="KR">KR</button>
+                    <button type="button" data-lang="EN">EN</button>
+                </div>
+                <a class="mobile-to-main" href="">소온 바로가기</a>
+            </div>
+        </div>
+    </nav>
+
+<!-- 메인영역 -->
+        <main class="main_visual">
+            <div class="main_slider swiper mySwiper">
+                <div class="slide_box swiper-wrapper">
+                    <div class="box1 swiper-slide">
+                        <div class="main_img">
+                            <img src="assets/images/main01.jpg" alt="법무법인 메인 이미지" class="main-pc">
+                            <img src="assets/images/m-main01.jpg" alt="법무법인 메인 이미지" class="main-m">
+                        </div>
+                        <div class="in_obj">
+                            <div class="wrap_t">
+                                <div class="wrap_tit">
+                                    <p>배우자의 외도...</p>
+                                    <p>그리고 상간녀/상간남</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="box2 swiper-slide">
+                        <div class="main_img">
+                            <img src="assets/images/main02.jpg" alt="법무법인 메인 이미지" class="main-pc">
+                            <img src="assets/images/m-main02.jpg" alt="법무법인 메인 이미지" class="main-m">
+                        </div>
+                        <div class="in_obj">
+                            <div class="wrap_t">
+                                <div class="wrap_tit">
+                                    <p>평화로운 삶을 한 순간에 무너뜨린<br class="only_m"> 가정파괴범</p>
+                                    <p>제대로 응징하고 싶으신가요?</p>
+                                    <p class="then_txt">법무법인 소온이 해결해 드립니다.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <!-- 변호사 소개 -->
+        <section class="sec-visual">
+            <div class="sec__inner">
+                <div class="tit-box">
+                    <div class="main-tit">
+                        <div class="main-tit__sub-tit">변호사 소개</div>
+                        <div class="main-tit__tit">서울대, 판사, 대형로펌 출신의<br>실력파 변호사들</div>
+                    </div>
+                </div>
+                <div class="des-box">
+                    <div class="visual-swiper-wrap">
+                        <div class="swiper-container visual-swiper">
+                            <ul class="swiper-wrapper">
+                                <li class="swiper-slide visual-item visual-item--1">
+                                    <a href="" target="_self" class="cont">
+                                        <div class="img"><img src="https://plus.unsplash.com/premium_photo-1681491989810-fec17d4311ed?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="대표 변호사"></div>
+                                        <div class="txt_box">
+                                            <div><span>판사 출신</span><span>형사법 전문</span></div>
+                                            <div><strong>김하중</strong><span>대표 변호사</span></div>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="swiper-slide visual-item visual-item--2">
+                                    <a href="" target="_self" class="cont">
+                                        <div class="img"><img src="https://images.unsplash.com/photo-1648474484044-bb82df2f5a1f?q=80&w=928&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="대표 변호사"></div>
+                                        <div class="txt_box">
+                                            <div><span>서울대 출신</span><span>이혼전문</span></div>
+                                            <div><strong>이정진</strong><span>대표 변호사</span></div>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="swiper-slide visual-item visual-item--3">
+                                    <a href="" target="_self" class="cont">
+                                        <div class="img"><img src="https://images.unsplash.com/photo-1733348137479-2e726d326d9b?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D0" alt="대표 변호사"></div>
+                                        <div class="txt_box">
+                                            <div><span>대형로펌 출신</span><span>상간소송 전문</span></div>
+                                            <div><strong>장라라</strong><span>파트너 변호사</span></div>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="swiper-slide visual-item visual-item--2">
+                                    <a href="" target="_self" class="cont">
+                                        <div class="img"><img src="https://images.unsplash.com/photo-1736939763234-f176517e95ca?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="대표 변호사"></div>
+                                        <div class="txt_box">
+                                            <div><span>서울대 출신</span><span>이혼전문</span></div>
+                                            <div><strong>김오오</strong><span>대표 변호사</span></div>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="swiper-slide visual-item visual-item--3">
+                                    <a href="" target="_self" class="cont">
+                                        <div class="img"><img src="https://images.unsplash.com/photo-1685760259914-ee8d2c92d2e0?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="대표 변호사"></div>
+                                        <div class="txt_box">
+                                            <div><span>대형로펌 출신</span><span>상간소송 전문</span></div>
+                                            <div><strong>이루루</strong><span>변호사</span></div>
+                                        </div>
+                                    </a>
+                                </li>                                
+                            </ul>
+                        </div>
+                        <div class="swiper-button swiper-button-prev"></div>
+                        <div class="swiper-button swiper-button-next"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 소송전확인사항 -->
+		<section class="main-security-con area-box">
+			<div class="main-security-title" id="mainSecurityPoint">
+				<div class="main-security-title01">MAKE SURE TO</div>
+				<div class="main-security-title02">CHECK IT OUT</div>
+			</div>
+            <div class="main-secutity-cont">
+                <div class="main-security-right">
+                    <div class="main-tit-box scroll-object">
+                        <h5 class="main-sub-tit main-text-effect cm-word-split-JS">상간 소송 시작 전에<br class="pc-br">반드시 확인하세요!</h5>
+                    </div>
+                    <ul class="main-security-list" data-scroll="fade-up">
+                        <li class="main-security-item main-text-effect cm-word-split-JS">
+                            <a href="" class="btn-bg-JS"><div class="btn-bg-box"><span class="cm-fill"></span></div><em>소장은 언제까지 접수해야 하나요?</em><i class="xi-arrow-right"></i></a>
+                        </li>
+                        <li class="main-security-item main-text-effect cm-word-split-JS">
+                            <a href="" class="btn-bg-JS"><div class="btn-bg-box"><span class="cm-fill"></span></div><em>어떤 증거들이 필요한가요?</em><i class="xi-arrow-right"></i></a>
+                        </li>
+                        <li class="main-security-item main-text-effect cm-word-split-JS">
+                            <a href="" class="btn-bg-JS"><div class="btn-bg-box"><span class="cm-fill"></span></div><em>내 배우자도 똑같이 소송을 당할 수 있나요?</em><i class="xi-arrow-right"></i></a>
+                        </li>
+                        <li class="main-security-item main-text-effect cm-word-split-JS">
+                            <a href="" class="btn-bg-JS"><div class="btn-bg-box"><span class="cm-fill"></span></div><em>얼마까지 받아낼 수 있나요?</em><i class="xi-arrow-right"></i></a>
+                        </li>                            
+                    </ul>
+                </div>
+                <div class="main-security-left">
+                    <span><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">" alt=""></span>
+                </div>
+            </div>
+		</section>
+            <!-- 성공사레 -->
+            <section class="review_sect active ani_end">
+                <div class="tit-box">
+                    <div class="main-tit">
+                        <div class="main-tit__sub-tit">성공사례</div>
+                        <div class="main-tit__tit">상간 소송, 성공적인 결과로 증명합니다!</div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="swiper-container">
+                        <div class="swiper-wrapper">
+                            <a href="" class="swiper-slide item">
+                                <div class="txt_box">
+                                    <div class="type">상간남소송</div>
+                                    <div class="txt">유부녀임을 알고도 교제를 시작한 의뢰인 대리해, 위자료 50% 감액 성공</div>
+                                    <div class="user notranslate">
+                                        <span class="notranslate">2025.6.11</span>
+                                    </div>
+                                </div>
+                            </a>
+                            <a href="" class="swiper-slide item">
+                                <div class="txt_box">
+                                    <div class="type">상간남소송</div>
+                                    <div class="txt">유부녀임을 알고도 교제를 시작한 의뢰인 대리해, 위자료 50% 감액 성공</div>
+                                    <div class="user notranslate">
+                                        <span class="notranslate">2025.6.11</span>
+                                    </div>
+                                </div>
+                            </a>
+                            <a href="" class="swiper-slide item">
+                                <div class="img"><img src="https://images.unsplash.com/photo-1758518731462-d091b0b4ed0d?q=80&w=2062&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="의뢰인 상담 사진"></div>
+                            </a>
+                            <a href="" class="swiper-slide item">
+                                <div class="txt_box">
+                                    <div class="type">상간남소송</div>
+                                    <div class="txt">유부녀임을 알고도 교제를 시작한 의뢰인 대리해, 위자료 50% 감액 성공</div>
+                                    <div class="user notranslate">
+                                        <span class="notranslate">2025.6.11</span>
+                                    </div>
+                                </div>
+                            </a>
+                            <a href="" class="swiper-slide item">
+                                <div class="txt_box">
+                                    <div class="type">상간남소송</div>
+                                    <div class="txt">유부녀임을 알고도 교제를 시작한 의뢰인 대리해, 위자료 50% 감액 성공</div>
+                                    <div class="user notranslate">
+                                        <span class="notranslate">2025.6.11</span>
+                                    </div>
+                                </div>
+                            </a>
+                            <a href="" class="swiper-slide item">
+                                <div class="img"><img src="https://images.unsplash.com/photo-1758518729908-d4220a678d81?q=80&w=2062&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="의뢰인 상담 사진"></div>
+                            </a>
+                            <a href="" class="swiper-slide item">
+                                <div class="txt_box">
+                                    <div class="type">상간남소송</div>
+                                    <div class="txt">유부녀임을 알고도 교제를 시작한 의뢰인 대리해, 위자료 50% 감액 성공</div>
+                                    <div class="user notranslate">
+                                        <span class="notranslate">2025.6.11</span>
+                                    </div>
+                                </div>
+                            </a>
+                            <a href="" class="swiper-slide item">
+                                <div class="txt_box">
+                                    <div class="type">상간남소송</div>
+                                    <div class="txt">유부녀임을 알고도 교제를 시작한 의뢰인 대리해, 위자료 50% 감액 성공</div>
+                                    <div class="user notranslate">
+                                        <span class="notranslate">2025.6.11</span>
+                                    </div>
+                                </div>
+                            </a>
+                            <a href="" class="swiper-slide item">
+                                <div class="img"><img src="https://images.unsplash.com/photo-1758518731462-d091b0b4ed0d?q=80&w=2062&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="의뢰인 상담 사진"></div>
+                            </a>
+                            <a href="" class="swiper-slide item">
+                                <div class="txt_box">
+                                    <div class="type">상간남소송</div>
+                                    <div class="txt">유부녀임을 알고도 교제를 시작한 의뢰인 대리해, 위자료 50% 감액 성공</div>
+                                    <div class="user notranslate">
+                                        <span class="notranslate">2025.6.11</span>
+                                    </div>
+                                </div>
+                            </a>
+                            <a href="" class="swiper-slide item">
+                                <div class="txt_box">
+                                    <div class="type">상간남소송</div>
+                                    <div class="txt">유부녀임을 알고도 교제를 시작한 의뢰인 대리해, 위자료 50% 감액 성공</div>
+                                    <div class="user notranslate">
+                                        <span class="notranslate">2025.6.11</span>
+                                    </div>
+                                </div>
+                            </a>
+                            <a href="" class="swiper-slide item">
+                                <div class="img"><img src="https://images.unsplash.com/photo-1758518729908-d4220a678d81?q=80&w=2062&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="의뢰인 상담 사진"></div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- 상담받기 -->
+        <section class="cons_wrap btn_ps">
+            <div class="inner">
+                <p class="aos-init">저희 서비스를 꼼꼼히 보시고<strong>제대로 응징하고 싶으신 분만 문의주세요.</strong></p>
+                <p class="desc">단순 문의는 정중히 사양합니다.</p>
+            </div>
+            <div class="btn dk btn_area">
+                <a href="" class="btna scrollButton expand">
+                    <span class="btn_txt" style="opacity: 1;">전문가 상담받기</span>
+                </a>
+            </div>
+        </section>       
+
+    <footer class="main sub">
+        <div class="inner footer_wrap">
+            <div class="footer_logo">
+                <div class="logo-cont">
+                    <span class="logo-mark">SO</span>
+                    <span class="logo-text">
+                        <strong class="en">법무법인 소온</strong>
+                    </span>
+                </div>                
+            </div>
+            <div class="footer_txt_wrap">
+                <ul class="footer_menu">
+                    <li><a href="">이용약관</a></li>
+                    <li><a href="">개인정보처리방침</a></li>
+                </ul>
+                <ul class="footer_txt">
+                    <li>법무법인 소온</li>
+                    <li>대표변호사 : 이OO</li>
+                    <li>광고책임변호사 : 이OO</li>
+                </ul>
+                <ul class="footer_txt2">
+                    <li>사업자등록번호 : 000-00-00000</li>
+                    <li>
+                        <address class="footer_add">주소 : 서울시 강남구 선릉로 00로, 0층 (논현동, OO타워)</address>
+                    </li>
+                </ul>
+
+                <ul class="footer_tel">
+                    <li>TEL : 02-0000-0000</li>
+                    <li>FAX : 02-0000-0000</li>
+                </ul>
+                <p class="footer_copy">&copy; 2026 법무법인 소온</p>
+            </div>
+            <div class="f_site_area">
+                <div class="footer_family">
+                    <select class="footer_site" id="urlSelect" onchange="openWebsite()">
+                        <option value="default">FAMILY SITES</option>
+                        <option value="//crime.thenlaw.com/">형사사건</option>
+                        <option value="//scrime.thenlaw.com/">성범죄</option>
+                        <option value="//tcrime.thenlaw.com/">음주뺑소니</option>
+                        <option value="//dcrime.thenlaw.com/">마약사건</option>
+                        <option value="//mcrime.thenlaw.com/">군형사사건</option>
+                        <option value="//stalk.thenlaw.com/">스토킹, 데이트폭력</option>
+                        <option value="//child.thenlaw.com/">아동학대/가정폭력</option>
+                        <option value="//ecrime.thenlaw.com/">재산범죄</option>
+                        <option value="//ocrime.thenlaw.com/">공무집행방해</option>
+                        <option value="//divorce.thenlaw.com/">이혼</option>
+                    </select>
+                </div>
+                <ul class="f_sns">
+                    <li>
+                        <a href="">
+                            <svg viewBox="0 0 59.9 56">
+                                <g>
+                                    <path d="M30,0.8C13.7,0.8,0.5,11.2,0.5,24.1c0,8.4,5.6,15.7,14,19.8c-0.6,2.3-2.2,8.3-2.5,9.6
+                                        c-0.4,1.6,0.6,1.6,1.2,1.2c0.5-0.3,8.1-5.5,11.3-7.7c1.8,0.3,3.6,0.4,5.5,0.4c16.3,0,29.5-10.4,29.5-23.3S46.3,0.8,30,0.8z
+                                        M15.6,30.1c0,1.4-3.2,1.4-3.2,0c0-1.9,0-10.3,0-10.3h-3l0,0c-1.8,0-1.8-2.9,0-2.9c0,0,7.1,0.1,9.2,0.1c1.9,0,1.9,3,0,3
+                                        c-2,0-3,0-3,0V30.1z M27.2,30.4c-0.7-1.9-0.5-2-0.5-2h-5.5l-0.6,2.1c-0.7,1.5-3.4,0.3-2.8-1.2c0.9-2.1,3.6-9.8,4.3-11.5
+                                        c0.3-0.7,1-0.9,1.7-0.9c0.9,0,1.8,0.4,2,0.9c0.5,1.1,3.5,9.2,4.3,11.5C30.7,30.9,27.8,32,27.2,30.4z M38.5,31.1c-1.4,0-4.7,0-6.1,0
+                                        s-1.2-1.7-1.2-1.7s0-8.5,0-11.1l0,0c0-0.9,0.8-1.4,1.6-1.4s1.6,0.5,1.6,1.4c0,1.9,0,9.8,0,9.8s2.6,0,4,0
+                                        C39.9,28.1,39.9,31.1,38.5,31.1z M48.2,30.9l-4-5.5l-0.9,0.7c0,0,0,2.7,0,4.1c0,1.2-3.1,1.2-3.1,0c0-0.8,0.1-11.2,0-12.4h0
+                                        c0-0.6,0.8-1,1.6-1c0.7,0,1.5,0.3,1.5,0.9c0,1.6,0,4.4,0,4.4s4.5-4.5,5.2-5.2c0.7-0.7,2.7,1.4,2,2.1c-1.1,1.1-4,4.2-4,4.2l4.2,5.6
+                                        C51.6,30,49.1,32,48.2,30.9z"/>
+                                    <polygon points="22.1,25.6 25.6,25.6 24,20.3"/>
+                                </g>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="" target="_blank">
+                            <svg viewBox="0 0 59.9 56">
+                                <g>
+                                    <path d="M13.4,20.9c-1.1,0-2,0.9-2,2c0,1.1,0.9,2,2,2c1.1,0,2-0.9,2-2C15.4,21.8,14.5,20.9,13.4,20.9z"/>
+                                    <circle cx="33.4" cy="22.8" r="2.2"/>
+                                        <path d="M51.5,0.7H8.4c-4.3,0-7.9,3.5-7.9,7.9v25.6c0,4.3,3.5,7.9,7.9,7.9h15.2l5.2,12.2c0,0,0.4,1.1,1.2,1.1
+                                            c0,0,0,0,0,0c0.9,0,1.2-1.1,1.2-1.1L36.4,42h15.1c4.3,0,7.9-3.5,7.9-7.9V8.6C59.3,4.3,55.8,0.7,51.5,0.7z M19,23.3
+                                            c0,4.7-4.9,4.8-4.9,4.8c-1.9,0-2.9-1.2-2.9-1.2v0.8H7.7V13.2c0,0,0,0,0,0v0c0.2,0,3.5,0,3.5,0v5.5c0.8-1.4,3.2-1.4,3.2-1.4
+                                            C19.7,17.9,19,23.3,19,23.3z M25.2,17.8v9.9h-3.4v-9.8c0-1.3-1.7-1.7-1.7-1.7v-3.5C25.6,13,25.2,17.8,25.2,17.8z M33.4,28.1
+                                            c-3.2,0-5.8-2.4-5.8-5.3s2.6-5.3,5.8-5.3c3.2,0,5.8,2.4,5.8,5.3S36.6,28.1,33.4,28.1z M52.2,28.1c0,0,0,5-5.1,5h-1.6v-3.3h0.9
+                                            c0,0,2.2,0.2,2.1-3.1c0,0-0.4,1.3-3.4,1.3c0,0-4.3-0.3-4.3-4.5v-1.6c0,0,0.1-4.3,4.8-4.7c0,0,1.9-0.2,3,1.3v-1.1h3.5V28.1z"/>
+                                    <circle cx="46.8" cy="22.8" r="2.1"/>
+                                </g>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="" target="_blank">
+                            <svg viewBox="0 0 59.9 56">
+                                <g>
+                                    <path d="M29.9,5.4c7.4,0,8.2,0,11.1,0.2c2.7,0.1,4.1,0.6,5.1,0.9c1.3,0.5,2.2,1.1,3.2,2.1c1,1,1.6,1.9,2.1,3.2
+                                        c0.4,1,0.8,2.4,0.9,5.1c0.1,2.9,0.2,3.8,0.2,11.1s0,8.2-0.2,11.1c-0.1,2.7-0.6,4.1-0.9,5.1c-0.5,1.3-1.1,2.2-2.1,3.2
+                                        c-1,1-1.9,1.6-3.2,2.1c-1,0.4-2.4,0.8-5.1,0.9c-2.9,0.1-3.8,0.2-11.1,0.2s-8.2,0-11.1-0.2c-2.7-0.1-4.1-0.6-5.1-0.9
+                                        c-1.3-0.5-2.2-1.1-3.2-2.1c-1-1-1.6-1.9-2.1-3.2c-0.4-1-0.8-2.4-0.9-5.1C7.4,36.2,7.4,35.4,7.4,28s0-8.2,0.2-11.1
+                                        c0.1-2.7,0.6-4.1,0.9-5.1c0.5-1.3,1.1-2.2,2.1-3.2c1-1,1.9-1.6,3.2-2.1c1-0.4,2.4-0.8,5.1-0.9C21.7,5.4,22.6,5.4,29.9,5.4
+                                        M29.9,0.5c-7.5,0-8.4,0-11.4,0.2c-2.9,0.1-4.9,0.6-6.7,1.3C10.1,2.6,8.6,3.6,7,5.1C5.5,6.6,4.5,8.1,3.8,10
+                                        c-0.7,1.8-1.1,3.8-1.3,6.7C2.4,19.6,2.4,20.5,2.4,28c0,7.5,0,8.4,0.2,11.4c0.1,2.9,0.6,4.9,1.3,6.7c0.7,1.8,1.6,3.3,3.2,4.9
+                                        c1.5,1.5,3.1,2.5,4.9,3.2c1.8,0.7,3.8,1.1,6.7,1.3c2.9,0.1,3.9,0.2,11.4,0.2s8.4,0,11.4-0.2c2.9-0.1,4.9-0.6,6.7-1.3
+                                        c1.8-0.7,3.3-1.6,4.9-3.2c1.5-1.5,2.5-3.1,3.2-4.9c0.7-1.8,1.1-3.8,1.3-6.7c0.1-2.9,0.2-3.9,0.2-11.4s0-8.4-0.2-11.4
+                                        c-0.1-2.9-0.6-4.9-1.3-6.7c-0.7-1.8-1.6-3.3-3.2-4.9c-1.5-1.5-3.1-2.5-4.9-3.2c-1.8-0.7-3.8-1.1-6.7-1.3
+                                        C38.4,0.5,37.4,0.5,29.9,0.5L29.9,0.5z"/>
+                                    <path d="M29.9,13.9c-7.8,0-14.1,6.3-14.1,14.1s6.3,14.1,14.1,14.1S44.1,35.8,44.1,28S37.8,13.9,29.9,13.9z M29.9,37.2
+                                        c-5.1,0-9.2-4.1-9.2-9.2c0-5.1,4.1-9.2,9.2-9.2c5.1,0,9.2,4.1,9.2,9.2C39.1,33.1,35,37.2,29.9,37.2z"/>
+                                    <circle cx="44.6" cy="13.3" r="3.3"/>
+                                </g>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+<div class="footer">
+    <div class="quick_wrap">
+        <div class="menu_wrap">
+            
+            <a href="" target="_blank" class="menu">
+                <span class="ico">
+                    <svg viewBox="0 0 23.947 22" height="1em">
+                      <g id="kakaotalk" transform="translate(-2526.253 -10912)">
+                        <path id="패스_404" data-name="패스 404" d="M85.615,77.772l-.8,2.29h1.63l-.8-2.287-.026,0" transform="translate(2450.208 10842.268)"></path>
+                        <path id="패스_405" data-name="패스 405" d="M11.974,0C5.36,0,0,4.238,0,9.466c0,3.4,2.271,6.385,5.68,8.053-.25.935-.907,3.388-1.039,3.912-.162.651.239.642.5.467.206-.137,3.281-2.227,4.608-3.13a15.161,15.161,0,0,0,2.222.163c6.613,0,11.974-4.239,11.974-9.466S18.586,0,11.974,0M6.08,12.063a.582.582,0,0,1-.58.581H5.373a.583.583,0,0,1-.581-.581V7.869H3.654a.6.6,0,1,1,0-1.191h3.5a.6.6,0,1,1,0,1.191H6.08Zm5.732.55a.579.579,0,0,1-.738-.354l-.3-.848H8.389l-.3.848A.579.579,0,1,1,7,11.876l1.716-4.6a.822.822,0,0,1,.033-.078.833.833,0,0,1,.848-.6.857.857,0,0,1,.818.5l.006.005,1.745,4.774a.579.579,0,0,1-.354.738m3.758-.008H13.19a.54.54,0,0,1-.54-.541.551.551,0,0,1,.01-.1.628.628,0,0,1-.01-.1V7.24a.646.646,0,1,1,1.292,0v4.284H15.57a.541.541,0,0,1,0,1.081m5.088-.076a.577.577,0,0,1-.809-.115l-1.716-2.252-.369.369V12a.646.646,0,1,1-1.292,0V7.24a.646.646,0,1,1,1.292,0V8.923l2.03-2.03a.569.569,0,1,1,.8.8l-1.639,1.64,1.815,2.383a.578.578,0,0,1-.115.809" transform="translate(2526.253 10912)"></path>
+                      </g>
+                    </svg>
+                </span>
+                <span class="txt">카카오톡<br> 채팅상담</span>
+            </a>
+            <a href="tel: 02-0000-0000" class="menu mo_only_flex">
+                <span class="ico">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" height="1em"><path d="M375.8 275.2c-16.4-7-35.4-2.4-46.7 11.4l-33.2 40.6c-46-26.7-84.4-65.1-111.1-111.1L225.3 183c13.8-11.3 18.5-30.3 11.4-46.7l-48-112C181.2 6.7 162.3-3.1 143.6 .9l-112 24C13.2 28.8 0 45.1 0 64v0C0 300.7 183.5 494.5 416 510.9c4.5 .3 9.1 .6 13.7 .8c0 0 0 0 0 0c0 0 0 0 .1 0c6.1 .2 12.1 .4 18.3 .4l0 0c18.9 0 35.2-13.2 39.1-31.6l24-112c4-18.7-5.8-37.6-23.4-45.1l-112-48zM447.7 480C218.1 479.8 32 293.7 32 64v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0c0-3.8 2.6-7 6.3-7.8l112-24c3.7-.8 7.5 1.2 9 4.7l48 112c1.4 3.3 .5 7.1-2.3 9.3l-40.6 33.2c-12.1 9.9-15.3 27.2-7.4 40.8c29.5 50.9 71.9 93.3 122.7 122.7c13.6 7.9 30.9 4.7 40.8-7.4l33.2-40.6c2.3-2.8 6.1-3.7 9.3-2.3l112 48c3.5 1.5 5.5 5.3 4.7 9l-24 112c-.8 3.7-4.1 6.3-7.8 6.3c-.1 0-.2 0-.3 0z"></path></svg>
+                </span>
+                <span class="txt">전화문의</span>
+            </a>
+            <a href="" class="menu">
+                <span class="ico">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" height="1em"><path d="M352 192c0-88.4-71.6-160-160-160S32 103.6 32 192c0 15.6 5.4 37 16.6 63.4c10.9 25.9 26.2 54 43.6 82.1c34.1 55.3 74.4 108.2 99.9 140c25.4-31.8 65.8-84.7 99.9-140c17.3-28.1 32.7-56.3 43.6-82.1C346.6 229 352 207.6 352 192zm32 0c0 87.4-117 243-168.3 307.2c-12.3 15.3-35.1 15.3-47.4 0C117 435 0 279.4 0 192C0 86 86 0 192 0S384 86 384 192zm-240 0a48 48 0 1 0 96 0 48 48 0 1 0 -96 0zm48 80a80 80 0 1 1 0-160 80 80 0 1 1 0 160z"></path></svg>
+                </span>
+                <span class="txt">오시는 길</span>
+            </a>
+        </div>
+
+        <!-- 365일 24시간 상담신청 -->
+        <a href="" class="consult_btn">
+            <span class="consult_btn__txt">365일 24시간<br><strong>상담신청</strong></span>
+        </a>
+    </div>
+    <div class="quick_wrap_mo">
+                <a href="" target="_blank" class="menu">
+            <span class="ico">
+                <svg viewBox="0 0 23.947 22" height="1em">
+                  <g id="kakaotalk" transform="translate(-2526.253 -10912)">
+                    <path d="M85.615,77.772l-.8,2.29h1.63l-.8-2.287-.026,0" transform="translate(2450.208 10842.268)"></path>
+                    <path d="M11.974,0C5.36,0,0,4.238,0,9.466c0,3.4,2.271,6.385,5.68,8.053-.25.935-.907,3.388-1.039,3.912-.162.651.239.642.5.467.206-.137,3.281-2.227,4.608-3.13a15.161,15.161,0,0,0,2.222.163c6.613,0,11.974-4.239,11.974-9.466S18.586,0,11.974,0M6.08,12.063a.582.582,0,0,1-.58.581H5.373a.583.583,0,0,1-.581-.581V7.869H3.654a.6.6,0,1,1,0-1.191h3.5a.6.6,0,1,1,0,1.191H6.08Zm5.732.55a.579.579,0,0,1-.738-.354l-.3-.848H8.389l-.3.848A.579.579,0,1,1,7,11.876l1.716-4.6a.822.822,0,0,1,.033-.078.833.833,0,0,1,.848-.6.857.857,0,0,1,.818.5l.006.005,1.745,4.774a.579.579,0,0,1-.354.738m3.758-.008H13.19a.54.54,0,0,1-.54-.541.551.551,0,0,1,.01-.1.628.628,0,0,1-.01-.1V7.24a.646.646,0,1,1,1.292,0v4.284H15.57a.541.541,0,0,1,0,1.081m5.088-.076a.577.577,0,0,1-.809-.115l-1.716-2.252-.369.369V12a.646.646,0,1,1-1.292,0V7.24a.646.646,0,1,1,1.292,0V8.923l2.03-2.03a.569.569,0,1,1,.8.8l-1.639,1.64,1.815,2.383a.578.578,0,0,1-.115.809" transform="translate(2526.253 10912)"></path>
+                  </g>
+                </svg>
+            </span>
+            <span class="txt">카카오톡 채팅상담</span>
+        </a>
+        <a href="tel: 02-0000-0000" class="menu mo_only_flex">
+                <span class="ico">
+                    <svg viewBox="0 0 512 512" height="1em"><path d="M375.8 275.2c-16.4-7-35.4-2.4-46.7 11.4l-33.2 40.6c-46-26.7-84.4-65.1-111.1-111.1L225.3 183c13.8-11.3 18.5-30.3 11.4-46.7l-48-112C181.2 6.7 162.3-3.1 143.6 .9l-112 24C13.2 28.8 0 45.1 0 64v0C0 300.7 183.5 494.5 416 510.9c4.5 .3 9.1 .6 13.7 .8c0 0 0 0 0 0c0 0 0 0 .1 0c6.1 .2 12.1 .4 18.3 .4l0 0c18.9 0 35.2-13.2 39.1-31.6l24-112c4-18.7-5.8-37.6-23.4-45.1l-112-48zM447.7 480C218.1 479.8 32 293.7 32 64v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0c0-3.8 2.6-7 6.3-7.8l112-24c3.7-.8 7.5 1.2 9 4.7l48 112c1.4 3.3 .5 7.1-2.3 9.3l-40.6 33.2c-12.1 9.9-15.3 27.2-7.4 40.8c29.5 50.9 71.9 93.3 122.7 122.7c13.6 7.9 30.9 4.7 40.8-7.4l33.2-40.6c2.3-2.8 6.1-3.7 9.3-2.3l112 48c3.5 1.5 5.5 5.3 4.7 9l-24 112c-.8 3.7-4.1 6.3-7.8 6.3c-.1 0-.2 0-.3 0z"></path></svg>
+                </span>
+            <span class="txt">전화문의</span>
+        </a>
+        <a href="/?p=41" class="menu">
+                <span class="ico">
+                    <svg viewBox="0 0 384 512" height="1em"><path d="M352 192c0-88.4-71.6-160-160-160S32 103.6 32 192c0 15.6 5.4 37 16.6 63.4c10.9 25.9 26.2 54 43.6 82.1c34.1 55.3 74.4 108.2 99.9 140c25.4-31.8 65.8-84.7 99.9-140c17.3-28.1 32.7-56.3 43.6-82.1C346.6 229 352 207.6 352 192zm32 0c0 87.4-117 243-168.3 307.2c-12.3 15.3-35.1 15.3-47.4 0C117 435 0 279.4 0 192C0 86 86 0 192 0S384 86 384 192zm-240 0a48 48 0 1 0 96 0 48 48 0 1 0 -96 0zm48 80a80 80 0 1 1 0-160 80 80 0 1 1 0 160z"></path></svg>
+                </span>
+            <span class="txt">오시는 길</span>
+        </a>
+    </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
