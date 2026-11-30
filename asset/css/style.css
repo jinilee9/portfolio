@@ -39,13 +39,18 @@ body {
     font-size: 1.4rem;
   }
 }
+/* WebP <picture> 사용 시 레이아웃에 영향 없도록 */
+picture {
+  display: contents;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
   height: 1px;
   padding: 0;
   overflow: hidden;
-  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
   white-space: nowrap;
   border: 0;
 }
@@ -272,7 +277,7 @@ nav a::before {
 .work__content {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
-  grid-auto-rows: 32rem;
+  grid-auto-rows: 320px;
   white-space: nowrap;
 }
 .work__content-list {
@@ -406,13 +411,13 @@ nav a::before {
   opacity: 1;
   display: inline;
 }
-.work__content-gridinfo .gridbtn:hover i {
+.work__content-gridinfo .gridbtn:hover .icon {
   opacity: 0;
   display: none;
 }
 
-/* =   popIframe ------------------------------------------------------------*/
-#popIframe {
+/* =   popDetail ------------------------------------------------------------*/
+#popDetail {
   display: none;
   position: fixed;
   left: 0;
@@ -422,7 +427,7 @@ nav a::before {
   height: 100%;
   background: #021813;
 }
-#popIframe:before {
+#popDetail:before {
   content: "";
   position: absolute;
   left: 0;
@@ -433,10 +438,10 @@ nav a::before {
   transform: skew(0, 5deg);
   transition: top 1.6s;
 }
-#popIframe.close:before {
+#popDetail.close:before {
   top: 0%;
 }
-#popIframe .btn_close {
+#popDetail .btn_close {
   display: none;
   position: absolute;
   right: 2%;
@@ -448,7 +453,7 @@ nav a::before {
   background: none;
   cursor: pointer;
 }
-#popIframe .btn_close span {
+#popDetail .btn_close span {
   position: absolute;
   left: 0;
   top: 50%;
@@ -458,7 +463,7 @@ nav a::before {
   text-indent: -99999px;
   background: transparent;
 }
-#popIframe .btn_close span:before {
+#popDetail .btn_close span:before {
   content: "";
   position: absolute;
   left: 0;
@@ -469,7 +474,7 @@ nav a::before {
   background: #666;
   transform: rotate3d(0, 0, 1, -45deg);
 }
-#popIframe .btn_close span:after {
+#popDetail .btn_close span:after {
   content: "";
   position: absolute;
   left: 0;
@@ -480,10 +485,26 @@ nav a::before {
   background: #666;
   transform: rotate3d(0, 0, 1, 45deg);
 }
-#popIframe .frame {
-  overflow: hidden;
+#popDetail .detail-body {
+  overflow-y: auto;
+  overscroll-behavior: contain;
   width: 100%;
   height: 100%;
+}
+#popDetail .detail-frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+#popDetail .detail-error {
+  padding: 20rem 2rem;
+  color: #fff;
+  line-height: 1.8;
+  text-align: center;
+}
+#popDetail .detail-error a {
+  text-decoration: underline;
 }
 
 #page-transition {
@@ -515,10 +536,11 @@ nav a::before {
 #page-transition.active::before {
   transform: skew(0, 0);
 }
+
+
 strong{
   font-weight: 600;
 }
-
 /* pf */
 .pf {
   background-color: #fff;
@@ -678,10 +700,10 @@ strong{
 .line-boximg{
   border: 1px solid #ccc;
 }
-.pf__content-sub:has(> .pf__content-num.ideation) img + .pf__content-about-desc {
+.pf__content-sub:has(> .pf__content-num.ideation) :is(img, picture) + .pf__content-about-desc {
   margin-top: 6rem;
 }
-
+/* IA Before/After: 데스크탑 좌우 배치, 모바일 상하 배치 */
 .pf__content-wireframe-compare {
   display: flex;
   flex-wrap: wrap;
@@ -748,7 +770,7 @@ strong{
 .pf__content-sub-img {
   margin-top: 4rem;
 }
-
+/* 노트북 목업 + 화면 스크롤 애니메이션 */
 .laptop-wrap {
   position: relative;
   width: 100%;
@@ -792,7 +814,7 @@ strong{
     animation: none;
   }
 }
-
+/* 추가 설계 (Solution 내 서브섹션) */
 .pf__content-extra {
   margin-top: 6rem;
   padding: 3.2rem;
@@ -860,7 +882,12 @@ strong{
   border: 1px solid #ccc;
   cursor: zoom-in;
 }
-
+/* .pf__content-compare figcaption {
+  margin-top: 1.2rem;
+  font-size: 2rem;
+  text-align: center;
+  color: #999;
+} */
 .pf__content-compare-arrow {
   flex: none;
   font-size: 2.8rem;
@@ -1646,21 +1673,15 @@ strong{
 
 /*effect*/
 .effect {
-  -webkit-transition: all 0.2s ease;
   transition: all 0.2s ease;
-  -webkit-transform: translateY(50px);
-  -ms-transform: translateY(50px);
   transform: translateY(50px);
   will-change: transform, transition, opacity;
   opacity: 0;
-  -webkit-transition: opacity 0.5s ease-in-out, -webkit-transform 0.5s ease-in-out;
   transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
 }
 
 .fade_in_up {
   opacity: 1 !important;
-  -webkit-transform: translateY(0) !important;
-  -ms-transform: translateY(0) !important;
   transform: translateY(0) !important;
 }
 
@@ -1820,7 +1841,7 @@ strong{
   }
 }
 @media screen and (max-width: 640px) {
-  .btn_goback, #popIframe .btn_close {
+  .btn_goback, #popDetail .btn_close {
     width: 30px;
     height: 30px;
   }
