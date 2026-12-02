@@ -55,7 +55,7 @@
                         포트폴리오를 준비하며 이 코드를 기준으로 시스템을 다시 정리했습니다.
                         코드에 있던 값을 그대로 <strong>Figma Variable과 Component로 옮기고</strong>,
                         정리하는 과정에서 코드에 없던 <strong>호버·비활성·오류 상태를 새로 정의</strong>했습니다.
-                        이 페이지의 값과 클래스 이름은 모두 실제 퍼블리싱 코드(<code class="ds-code">layout.css</code>)에서 가져왔습니다.
+                        그래서 이 페이지의 색·크기 값과 <code class="ds-code">.fill_btn</code> 같은 클래스 이름은 퍼블리싱할 때 실제로 사용한 그대로입니다.
                     </p>
                 </div>
 
@@ -68,7 +68,7 @@
                     </p>
 
                     <h4 class="ds-h4">Color · CSS Variables</h4>
-                    <p class="ds-h4sub">layout.css의 :root에 정의된 값 그대로</p>
+                    <p class="ds-h4sub">퍼블리싱 CSS의 :root에 정의한 값</p>
                     <div class="ds-swatches">
                         <div class="ds-swatch"><i style="background:#100E7B"></i><p>--primary</p><small>#100E7B</small></div>
                         <div class="ds-swatch"><i style="background:rgba(16,13,123,.1)"></i><p>--primary-opacity</p><small>rgba(16,13,123,.1)</small></div>
@@ -314,7 +314,7 @@
                         <div><b>Figma Variable</b>color/action/primary</div><span>→</span>
                         <div><b>컴포넌트 클래스</b>.fill_btn · .nav_link.active</div>
                     </div>
-<pre class="ds-pre"><span class="c">/* layout.css (실제 코드 발췌) */</span>
+<pre class="ds-pre"><span class="c">/* 관리자 페이지 CSS 발췌 */</span>
 <span class="k">:root</span> {
   --primary: <span class="v">#100E7B</span>;
   --primary-opacity: <span class="v">rgba(16,13,123, 0.1)</span>;
