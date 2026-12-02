@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="HandheldFriendly" content="true">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>SAMPLE ADMIN - 매출정보</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#ffffff">
+
+    <link rel="stylesheet" type="text/css" href="assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/layout.css">
+
+
+    <script type="text/javascript" src="https://code.jquery.com/jquery-latest.min.js"></script>
+<style>.demo_bar{position:relative;z-index:999;display:flex;align-items:center;gap:6px;overflow-x:auto;background:#1A1A2E;color:#fff;padding:8px 20px;font-size:12px;font-family:"Noto Sans KR",sans-serif;white-space:nowrap}.demo_bar b{color:#A3A3AC;font-weight:500;margin-right:10px}.demo_bar a{padding:4px 10px;border-radius:20px;color:#ddd}.demo_bar a:hover{background:rgba(255,255,255,.12)}.demo_bar a.on{background:#fff;color:#100E7B;font-weight:700}.login_page .demo_bar{position:absolute;top:0;left:0;right:0}</style>
+</head>
+<body>
+    <div class="wrap">
+<nav class="demo_bar" aria-label="데모 페이지 목록"><b>퍼블리싱 데모 · PC 1440px 기준 · 저장·검색 등 서버 기능은 동작하지 않습니다</b><a href="index.html">로그인</a><a href="status.html">이용자현황</a><a href="member.html">회원검색</a><a href="member-detail.html">회원 상세</a><a href="member-info.html">회원 세부정보</a><a href="profit.html" class="on">매출정보</a><a href="matching.html">매칭정보</a></nav>
+
+        <header class="header">
+            <div class="header_inner">
+                <nav class="header_nav">
+                    <h2 class="sr-only">Page Navigation</h2>
+                    <ul class="nav">
+                        <li class="nav_item">
+                            <a class="nav_link" href="status.html">이용자현황</a>
+                        </li>
+                        <li class="nav_item">
+                            <a class="nav_link" href="member.html">회원검색</a>
+                        </li>
+                        <li class="nav_item">
+                            <a class="nav_link active" href="profit.html">매출정보</a>
+                        </li>
+                        <li class="nav_item">
+                            <a class="nav_link" href="matching.html">매칭정보</a>
+                        </li>
+                    </ul>
+                    <a href="index.html" class="logout_btn">로그아웃</a>
+                </nav>
+            </div>
+        </header>
+        <div class="container">
+            <section class="profit bg-white">
+                <div class="inner">
+                    <div class="profit_content">
+                        <div>
+                            <h2 class="title">매출정보</h2>
+                            <div class="table_2col mt-3">
+                                <table class="table_2col_content">
+                                    <thead class="table_head">
+                                        <tr>
+                                            <th colspan="4" class="caption"><span>2024월 02월 01일</span> ~ <span>2024월 02월 10일</span></th>
+                                        </tr>
+                                        <tr>
+                                            <th colspan="2" class="f_col">매출액</th>
+                                            <th>건수</th>
+                                            <th>금액</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="table_body">
+                                        <tr>
+                                            <td rowspan="4" class="f_col">결재방법</td>
+                                            <td>카드</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                        </tr>
+                                        <tr>
+                                            <td>현금</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                        </tr>
+                                        <tr>
+                                            <td>계좌입금</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                        </tr>
+                                        <tr>
+                                            <td>기타</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                        </tr>
+                                        <tr>
+                                            <td rowspan="3" class="f_col">매출구분</td>
+                                            <td>가입매출</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                        </tr>
+                                        <tr>
+                                            <td>재가입</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                        </tr>
+                                        <tr>
+                                            <td>성혼매출</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <table class="table_2col_content">
+                                    <thead class="table_head">
+                                        <tr>
+                                            <th colspan="4" class="caption">
+                                                <div class="">
+                                                    <a class="text-dark fs-4" href=""><img src="assets/images/icons/icon-arrowleft.svg" alt=""></a>
+                                                    <span class="ml-2 mr-2 fs-4 font-weight-bold">2024월 02월</span>
+                                                    <a class="text-dark fs-4" href=""><img src="assets/images/icons/icon-arrowright.svg" alt=""></a>
+                                                </div>
+                                            </th>
+                                        </tr>
+                                        <tr>
+                                            <th colspan="2" class="f_col">매출액</th>
+                                            <th>건수</th>
+                                            <th>금액</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="table_body">
+                                        <tr>
+                                            <td rowspan="4" class="f_col">결재방법</td>
+                                            <td>카드</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                        </tr>
+                                        <tr>
+                                            <td>현금</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                        </tr>
+                                        <tr>
+                                            <td>계좌입금</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                        </tr>
+                                        <tr>
+                                            <td>기타</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                        </tr>
+                                        <tr>
+                                            <td rowspan="3" class="f_col">매출구분</td>
+                                            <td>가입매출</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                        </tr>
+                                        <tr>
+                                            <td>재가입</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                        </tr>
+                                        <tr>
+                                            <td>성혼매출</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                            <td><span>190,017,800</span> 원</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        <div class="mt-6">
+                            <h2 class="title">나의 매출액</h2>
+                            <div class="amount mt-3">
+                                <div class="amount_box w-2n">
+                                    <div class="amount_item">
+                                        <div>가입매출</div>
+                                        <div><span class="amount_num">190,017,800</span> 원</div>
+                                    </div>
+                                </div>
+                                <div class="amount_box w-2n">
+                                    <div class="amount_item">
+                                        <div>성혼매출</div>
+                                        <div><span class="amount_num">190,017,800</span> 원</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="no_tabs">
+                <div class="inner">
+                    <div class="bg-white">
+                        <div class="tabs_body">
+                            <div class="tabs_body-left w-4">
+                                <h3 class="title">매출검색</h3>
+                                <div class="recommend">
+                                    <form name="recommend" method="post">
+                                        <div class="tabs_form">
+                                            <div class="input_item">
+                                                <label for="searchdate" class="input_lable">기간</label>
+                                                <div class="input_item-two">
+                                                    <input type="date" class="input">
+                                                    <input type="date" class="input">
+                                                </div>
+                                            </div>
+                                            <div class="tabs_tinput">
+                                                <div class="input_item tabs_input">
+                                                    <label for="sort" class="input_lable">매출구분</label>
+                                                    <select name="sort" id="sort" class="select_box">
+                                                        <option value="">선택</option>
+                                                        <option value="">가입매출</option>
+                                                        <option value="">재가입매출</option>
+                                                        <option value="">성혼매출</option>
+                                                    </select>
+                                                </div>
+                                                <div class="input_item tabs_input">
+                                                    <label for="incomingRoute" class="input_lable">인입경로</label>
+                                                    <select name="incomingRoute" id="incomingRoute" class="select_box">
+                                                        <option value="">선택</option>
+                                                        <option value="">홈페이지</option>
+                                                        <option value="">인콜</option>
+                                                        <option value="">당방</option>
+                                                        <option value="">지인소개</option>
+                                                        <option value="">회원소개</option>
+                                                        <option value="">기타</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                            <div class="tabs_tinput">
+                                                <div class="input_item tabs_input">
+                                                    <label for="religion" class="input_lable">상담담당자</label>
+                                                    <input type="text" id="religion" class="input">
+                                                </div>
+                                                <div class="input_item tabs_input">
+                                                    <label for="matching" class="input_lable">매칭담당자</label>
+                                                    <input type="text" id="matching" class="input">
+                                                </div>
+                                            </div>
+                                            <div class="btn_wrap-end">
+                                                <button type="button" class="fill_btn">검색</button>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                            <div class="tabs_body-right w-10">
+                                <div><button type="button" class="lineb_btn">결과다운로드</button></div>
+                                <div class="table">
+                                    <table class="table_content">
+                                        <thead class="table_head">
+                                            <tr>
+                                                <th class="f_col">번호</th>
+                                                <th>결제일</th>
+                                                <th>회원명</th>
+                                                <th>담당자</th>
+                                                <th>결제금액</th>
+                                                <th>매출구분</th>
+                                                <th>현금영수증</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody class="table_body">
+                                            <tr>
+                                                <td class="f_col">10</td>
+                                                <td>2023.11.10</td>
+                                                <td>아무개</td>
+                                                <td>아무개</td>
+                                                <td><span>190,017,800</span> 원</td>
+                                                <td><span>190,017,800</span> 원</td>
+                                                <td>현금영수증</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="f_col">10</td>
+                                                <td>2023.11.10</td>
+                                                <td>아무개</td>
+                                                <td>아무개</td>
+                                                <td><span>190,017,800</span> 원</td>
+                                                <td><span>190,017,800</span> 원</td>
+                                                <td>현금영수증</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <div class="pagination">
+                                    <ul class="pagination_content">
+                                        <li><button class="pagination_btn prev_btn" title="previous page">❮</button></li>
+                                        <li><button class="pagination_btn" title="first page - page 1">1</button></li>
+                                        <li><button class="pagination_btn" title="page 2">2</button></li>
+                                        <li><span>...</span></li>                                        
+                                        <li><button class="pagination_btn pagination_active" title="current page - page 9">9</button></li>
+                                        <li><button class="pagination_btn" title="page 10">10</button></li>
+                                        <li><button class="pagination_btn next_btn" title="next page">❯</button></li>
+                                    </ul>
+                                </div>
+                            </div>    
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    <script type="text/javascript" src="assets/js/script.js"></script>
+</body>
+
+<script>
+    // tab
+    $(document).ready(function () {
+
+        $('.tab_item').click(function () {
+            var tab_id = $(this).attr('data-tab');
+
+            $('.tab_item').removeClass('current');
+            $('.tabs_section').removeClass('current');
+
+            $(this).addClass('current');
+            $("#" + tab_id).addClass('current');
+        })
+
+    })
+</script>
+<script>
+    //file upload
+    $(window).on('load', function () {
+        fileUpload();
+    })
+
+    function fileUpload() {
+        $(".fileupload input[type=file]").on("change", function () {
+            const fileName = $(this).val().split("\\").pop();
+            $(this).siblings(".fileupload_btn").text(fileName);
+        });
+    }
+</script>
+
+</html>

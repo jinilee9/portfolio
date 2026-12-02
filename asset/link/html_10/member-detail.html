@@ -1,0 +1,1739 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="HandheldFriendly" content="true">
+    <meta name="apple-mobile-web-app-capable" content="yes">  
+    <title>SAMPLE ADMIN - 회원 상세</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#ffffff">
+
+    <link rel="stylesheet" type="text/css" href="assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/layout.css">
+
+ 
+    <script type="text/javascript" src="https://code.jquery.com/jquery-latest.min.js"></script>
+<style>.demo_bar{position:relative;z-index:999;display:flex;align-items:center;gap:6px;overflow-x:auto;background:#1A1A2E;color:#fff;padding:8px 20px;font-size:12px;font-family:"Noto Sans KR",sans-serif;white-space:nowrap}.demo_bar b{color:#A3A3AC;font-weight:500;margin-right:10px}.demo_bar a{padding:4px 10px;border-radius:20px;color:#ddd}.demo_bar a:hover{background:rgba(255,255,255,.12)}.demo_bar a.on{background:#fff;color:#100E7B;font-weight:700}.login_page .demo_bar{position:absolute;top:0;left:0;right:0}</style>
+</head>
+<body>
+    <div class="wrap">
+<nav class="demo_bar" aria-label="데모 페이지 목록"><b>퍼블리싱 데모 · PC 1440px 기준 · 저장·검색 등 서버 기능은 동작하지 않습니다</b><a href="index.html">로그인</a><a href="status.html">이용자현황</a><a href="member.html">회원검색</a><a href="member-detail.html" class="on">회원 상세</a><a href="member-info.html">회원 세부정보</a><a href="profit.html">매출정보</a><a href="matching.html">매칭정보</a></nav>
+
+        <header class="header">
+            <div class="header_inner">
+                <nav class="header_nav">
+                    <h2 class="sr-only">Page Navigation</h2>
+                    <ul class="nav">
+                        <li class="nav_item">
+                            <a class="nav_link" href="status.html">이용자현황</a>
+                        </li>
+                        <li class="nav_item">
+                            <a class="nav_link active" href="member.html">회원검색</a>
+                        </li>
+                        <li class="nav_item">
+                            <a class="nav_link" href="profit.html">매출정보</a>
+                        </li>
+                        <li class="nav_item">
+                            <a class="nav_link" href="matching.html">매칭정보</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <div class="container">
+            <section class="crt_profile bg-white">
+                <div class="inner">
+                    <div class="crt_profile_content">
+                        <div class="crt_profile-imgupload">
+                            <ul class="crt_profile-imgupload-list">
+                                <li class="crt_profile-imgupload-item">
+                                    <div class="drag_area border-8">
+                                        <div class="drag_btn">
+                                            <div class="imgupload_icon">
+                                                <img src="assets/images/icons/icon-imgupload.svg" alt="icon-imgupload">
+                                            </div>
+                                            <span class="imgupload_btn">이미지 등록</span>
+                                            <input type="file" accept="image/*" hidden class="drag_input">
+                                            <span class="imgupload_support">JPEG, JPG, PNG</span>
+                                        </div>
+                                    </div>
+                                    <div class="imgdelete_btn"><img src="assets/images/icons/icon-delete.svg" alt="icon-delete"></div>
+                                </li>
+                                <li class="crt_profile-imgupload-item">
+                                    <div class="drag_area border-8">
+                                        <div class="drag_btn">
+                                            <div class="imgupload_icon">
+                                                <img src="assets/images/icons/icon-imgupload.svg" alt="icon-imgupload">
+                                            </div>
+                                            <span class="imgupload_btn">이미지 등록</span>
+                                            <input type="file" accept="image/*" hidden class="drag_input">
+                                            <span class="imgupload_support">JPEG, JPG, PNG</span>
+                                        </div>
+                                    </div>
+                                    <div class="imgdelete_btn"><img src="assets/images/icons/icon-delete.svg" alt="icon-delete"></div>
+                                </li>
+                                <li class="crt_profile-imgupload-item">
+                                    <div class="drag_area border-8">
+                                        <div class="drag_btn">
+                                            <div class="imgupload_icon">
+                                                <img src="assets/images/icons/icon-imgupload.svg" alt="icon-imgupload">
+                                            </div>
+                                            <span class="imgupload_btn">이미지 등록</span>
+                                            <input type="file" accept="image/*" hidden class="drag_input">
+                                            <span class="imgupload_support">JPEG, JPG, PNG</span>
+                                        </div>
+                                    </div>
+                                    <div class="imgdelete_btn"><img src="assets/images/icons/icon-delete.svg" alt="icon-delete"></div>
+                                </li>
+                                <li class="crt_profile-imgupload-item">
+                                    <div class="drag_area border-8">
+                                        <div class="drag_btn">
+                                            <div class="imgupload_icon">
+                                                <img src="assets/images/icons/icon-imgupload.svg" alt="icon-imgupload">
+                                            </div>
+                                            <span class="imgupload_btn">이미지 등록</span>
+                                            <input type="file" accept="image/*" hidden class="drag_input">
+                                            <span class="imgupload_support">JPEG, JPG, PNG</span>
+                                        </div>
+                                    </div>
+                                    <div class="imgdelete_btn"><img src="assets/images/icons/icon-delete.svg" alt="icon-delete"></div>
+                                </li>
+                                <li class="crt_profile-imgupload-item">
+                                    <div class="drag_area border-8">
+                                        <div class="drag_btn">
+                                            <div class="imgupload_icon">
+                                                <img src="assets/images/icons/icon-imgupload.svg" alt="icon-imgupload">
+                                            </div>
+                                            <span class="imgupload_btn">이미지 등록</span>
+                                            <input type="file" accept="image/*" hidden class="drag_input">
+                                            <span class="imgupload_support">JPEG, JPG, PNG</span>
+                                        </div>
+                                    </div>
+                                    <div class="imgdelete_btn"><img src="assets/images/icons/icon-delete.svg" alt="icon-delete"></div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="crt_profile-body">
+                            <h2 class="title">기본정보</h2>
+                            <form name="" method="post">
+                                <div class="radio_wrap no_lable">
+                                    <label for="option01" class="radio">
+                                        <input type="radio" id="option01" name="selector" checked>
+                                        <span class="radio_txt">초혼</span>
+                                    </label>
+                                    <label for="option02" class="radio">
+                                        <input type="radio" id="option02" name="selector">
+                                        <span class="radio_txt">재혼</span>
+                                    </label>
+                                </div>
+                                <div class="input_wrap">
+                                    <div class="input_list">
+                                        <div class="input_item">
+                                            <label for="name" class="input_lable">성명</label>
+                                            <input type="text" id="name" class="input">
+                                        </div>
+                                        <div class="input_item">
+                                            <p class="input_lable">성별</p>
+                                            <div class="radio_wrap">
+                                                <label for="male" class="radio">
+                                                    <input type="radio" id="male" name="userSex" checked>
+                                                    <span class="radio_txt">남자</span>
+                                                </label>
+                                                <label for="female" class="radio">
+                                                    <input type="radio" id="female" name="userSex">
+                                                    <span class="radio_txt">여자</span>
+                                                </label>
+                                            </div>
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="birth" class="input_lable">생년월일</label>
+                                            <input type="text" id="birth" class="input">
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="someone" class="input_lable">매칭상대</label>
+                                            <select name="someone" id="someone" class="select_box">
+                                                <option value="">선택</option>
+                                                <option value="">매칭중</option>
+                                                <option value="">단기보류</option>
+                                                <option value="">장기보류</option>
+                                                <option value="">교제</option>
+                                                <option value="">외부교재</option>
+                                                <option value="">성혼확정</option>
+                                                <option value="">외부성혼</option>
+                                                <option value="">탈퇴요청</option>
+                                            </select>
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="counsel" class="input_lable">상담</label>
+                                            <input type="text" id="counsel" class="input">
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="matching" class="input_lable">매칭</label>
+                                            <input type="text" id="matching" class="input">
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="education" class="input_lable">학력</label>
+                                            <select name="education" id="education" class="select_box">
+                                                <option value="">선택</option>
+                                                <option value="">고졸이하</option>
+                                                <option value="">초대졸</option>
+                                                <option value="">대학재학</option>
+                                                <option value="">4년제대졸</option>
+                                                <option value="">대학원재학</option>
+                                                <option value="">대학원졸</option>
+                                                <option value="">박사이상</option>
+                                            </select>
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="school" class="input_lable">출신학교</label>
+                                            <input type="text" id="school" class="input">
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="career" class="input_lable">직업</label>
+                                            <select name="career" id="career" class="select_box">
+                                                <option value="">선택</option>
+                                                <option value="">전문직(의료)</option>
+                                                <option value="">전문직(법률)</option>
+                                                <option value="">전문직(기타)</option>
+                                                <option value="">공무원</option>
+                                                <option value="">공기업</option>
+                                                <option value="">중소기업</option>
+                                                <option value="">교수</option>
+                                                <option value="">중고등교사</option>
+                                                <option value="">초등교사</option>
+                                                <option value="">유치원교사</option>
+                                                <option value="">문화예술</option>
+                                                <option value="">승무원</option>
+                                                <option value="">엔지니어</option>
+                                                <option value="">연구원</option>
+                                                <option value="">자영업</option>
+                                                <option value="">프리랜서</option>
+                                                <option value="">학생</option>
+                                                <option value="">기타</option>
+                                            </select>
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="office" class="input_lable">직장</label>
+                                            <input type="text" id="office" class="input">
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="level" class="input_lable">회원레벨</label>
+                                            <select name="level" id="level" class="select_box">
+                                                <option value="">선택</option>
+                                                <option value="">정회원</option>
+                                                <option value="">스페셜회원</option>
+                                                <option value="">준회원</option>
+                                                <option value="">배정회원</option>
+                                                <option value="">배정OUT</option>
+                                                <option value="">결번회원</option>
+                                                <option value="">성혼회원</option>
+                                                <option value="">가입불가능</option>
+                                                <option value="">블랙회원</option>
+                                                <option value="">탈퇴회원</option>
+                                            </select>
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="state" class="input_lable">회원상태</label>
+                                            <select name="state" id="state" class="select_box">
+                                                <option value="">선택</option>
+                                                <option value="">미확인</option>
+                                                <option value="">관심상</option>
+                                                <option value="">관심중</option>
+                                                <option value="">교제</option>
+                                                <option value="">결혼</option>
+                                                <option value="">미자격</option>
+                                                <option value="">장기</option>
+                                                <option value="">고연령</option>
+                                                <option value="">저연령</option>
+                                                <option value="">해외거주</option>
+                                                <option value="">강한거절</option>                                        
+                                                <option value="">결번</option>
+                                            </select>
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="contact" class="input_lable">연락처</label>
+                                            <input type="text" id="contact" class="input">
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="fcontact" class="input_lable">부연락처</label>
+                                            <input type="text" id="fcontact" class="input">
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="mcontact" class="input_lable">모연락처</label>
+                                            <input type="text" id="mcontact" class="input">
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="house" class="input_lable">거주지</label>
+                                            <select name="house" id="house" class="select_box">
+                                                <option value="">선택</option>
+                                                <option value="">서울특별시</option>
+                                                <option value="">인천광역시</option>
+                                                <option value="">부산광역시</option>
+                                                <option value="">대구광역시</option>
+                                                <option value="">울산광역시</option>
+                                                <option value="">대전광역시</option>
+                                                <option value="">광주광역시</option>
+                                                <option value="">세종시</option>
+                                                <option value="">경기도</option>
+                                                <option value="">강원도</option>
+                                                <option value="">충청북도</option>
+                                                <option value="">충청남도</option>
+                                                <option value="">경상북도</option>
+                                                <option value="">경상남도</option>
+                                                <option value="">제주도</option>
+                                                <option value="">해외</option>
+                                            </select>
+                                        </div>
+                                        <div class="input_item col_5-2">
+                                            <label for="address" class="input_lable">주소</label>
+                                            <input type="text" id="address" class="input">
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="income" class="input_lable">연소득</label>
+                                            <input type="text" id="income" class="input">
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="religion" class="input_lable">종교</label>
+                                            <select name="religion" id="religion" class="select_box">
+                                                <option value="">선택</option>
+                                                <option value="">기독교</option>
+                                                <option value="">불교</option>
+                                                <option value="">천주교</option>
+                                                <option value="">무교</option>
+                                                <option value="">기타</option>
+                                            </select>
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="height" class="input_lable">신장</label>
+                                            <input type="text" id="height" class="input">
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="weight" class="input_lable">체중</label>
+                                            <input type="text" id="weight" class="input">
+                                        </div>
+                                        <div class="input_item col_5-2">
+                                            <label for="incomingRoute" class="input_lable">인입경로</label>
+                                            <div class="input_item-two">
+                                                <select name="incomingRoute" id="" class="select_box">
+                                                    <option value="">선택</option>
+                                                    <option value="">홈페이지</option>
+                                                    <option value="">인콜</option>
+                                                    <option value="">장기보류</option>
+                                                    <option value="">교제</option>
+                                                    <option value="">외부교재</option>
+                                                    <option value="">성혼확정</option>
+                                                    <option value="">외부성혼</option>
+                                                    <option value="">탈퇴요청</option>
+                                                </select>
+                                                <input type="text" id="incomingRoute" class="input" placeholder="세부경로">
+                                            </div>
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="count" class="input_lable">매칭횟수</label>
+                                            <input type="text" id="count" class="input">
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="ereaction" class="input_lable">최종상담반응</label>
+                                            <select name="ereaction" id="ereaction" class="select_box">
+                                                <option value="">선택</option>
+                                                <option value="">매칭중</option>
+                                                <option value="">단기보류</option>
+                                                <option value="">장기보류</option>
+                                                <option value="">교제</option>
+                                                <option value="">외부교재</option>
+                                                <option value="">성혼확정</option>
+                                                <option value="">외부성혼</option>
+                                                <option value="">탈퇴요청</option>
+                                            </select>
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="ecounsel" class="input_lable">최종상담일</label>
+                                            <input type="text" id="ecounsel" class="input">
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="contract" class="input_lable">계약일</label>
+                                            <input type="text" id="contract" class="input">
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="termination" class="input_lable">계약종료일</label>
+                                            <input type="text" id="termination" class="input">
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="fee" class="input_lable">가입비</label>
+                                            <input type="text" id="fee" class="input">
+                                        </div>
+                                        <div class="input_item">
+                                            <label for="cost" class="input_lable">성혼비</label>
+                                            <input type="text" id="cost" class="input">
+                                        </div> 
+                                        <div class="input_item">
+                                            <div class="input_lable">계약서</div>
+                                            <label for="contractfile" class="fileupload">
+                                                <img src="assets/images/icons/icon-file.svg" alt="icon-file" class="fileupload_icon">
+                                                <span class="fileupload_btn">파일선택</span>
+                                                <input type="file" id="contractfile" accept="" hidden>
+                                                <img src="assets/images/icons/icon-delete-dark.svg" alt="icon-delete" class="filedelete_icon">
+                                            </label>
+                                        </div>
+                                        <div class="input_item">
+                                            <div class="input_lable">규약서</div>
+                                            <label for="agreementfile" class="fileupload">
+                                                <img src="assets/images/icons/icon-file.svg" alt="icon-file" class="fileupload_icon">
+                                                <span class="fileupload_btn">파일선택</span>
+                                                <input type="file" id="agreementfile" accept="" hidden>
+                                                <img src="assets/images/icons/icon-delete-dark.svg" alt="icon-delete" class="filedelete_icon">
+                                            </label>
+                                        </div>
+                                        <div class="input_item">
+                                            <div class="input_lable">가입서</div>
+                                            <label for="joinfile" class="fileupload">
+                                                <img src="assets/images/icons/icon-file.svg" alt="icon-file" class="fileupload_icon">
+                                                <span class="fileupload_btn">파일선택</span>
+                                                <input type="file" id="joinfile" accept="" hidden>
+                                                <img src="assets/images/icons/icon-delete-dark.svg" alt="icon-delete" class="filedelete_icon">
+                                            </label>
+                                        </div>
+                                        <div class="input_item">
+                                            <div class="input_lable">신분증</div>
+                                            <label for="idfile" class="fileupload">
+                                                <img src="assets/images/icons/icon-file.svg" alt="icon-file" class="fileupload_icon">
+                                                <span class="fileupload_btn">파일선택</span>
+                                                <input type="file" id="idfile" accept="" hidden>
+                                                <img src="assets/images/icons/icon-delete-dark.svg" alt="icon-delete" class="filedelete_icon">
+                                            </label>
+                                        </div>
+                                        <div class="input_item">
+                                            <div class="input_lable">자격증</div>
+                                            <label for="certfile" class="fileupload">
+                                                <img src="assets/images/icons/icon-file.svg" alt="icon-file" class="fileupload_icon">
+                                                <span class="fileupload_btn">파일선택</span>
+                                                <input type="file" id="certfile" accept="" hidden>
+                                                <img src="assets/images/icons/icon-delete-dark.svg" alt="icon-delete" class="filedelete_icon">
+                                            </label>
+                                        </div>
+                                        <div class="input_item">
+                                            <div class="input_lable">졸업증명</div>
+                                            <label for="grdfile" class="fileupload">
+                                                <img src="assets/images/icons/icon-file.svg" alt="icon-file" class="fileupload_icon">
+                                                <span class="fileupload_btn">파일선택</span>
+                                                <input type="file" id="grdfile" accept="" hidden>
+                                                <img src="assets/images/icons/icon-delete-dark.svg" alt="icon-delete" class="filedelete_icon">
+                                            </label>
+                                        </div>
+                                        <div class="input_item">
+                                            <div class="input_lable">재직증명</div>
+                                            <label for="workfile" class="fileupload">
+                                                <img src="assets/images/icons/icon-file.svg" alt="icon-file" class="fileupload_icon">
+                                                <span class="fileupload_btn">파일선택</span>
+                                                <input type="file" id="workfile" accept="" hidden>
+                                                <img src="assets/images/icons/icon-delete-dark.svg" alt="icon-delete" class="filedelete_icon">
+                                            </label>
+                                        </div>
+                                        <div class="input_item">
+                                            <div class="input_lable">혼인관계</div>
+                                            <label for="mrgfile" class="fileupload">
+                                                <img src="assets/images/icons/icon-file.svg" alt="icon-file" class="fileupload_icon">
+                                                <span class="fileupload_btn">파일선택</span>
+                                                <input type="file" id="mrgfile" accept="" hidden>
+                                                <img src="assets/images/icons/icon-delete-dark.svg" alt="icon-delete" class="filedelete_icon">
+                                            </label>
+                                        </div>
+                                        <div class="input_item">
+                                            <div class="input_lable">기타</div>
+                                            <label for="etc01" class="fileupload">
+                                                <img src="assets/images/icons/icon-file.svg" alt="icon-file" class="fileupload_icon">
+                                                <span class="fileupload_btn">파일선택</span>
+                                                <input type="file" id="etc01" accept="" hidden>
+                                                <img src="assets/images/icons/icon-delete-dark.svg" alt="icon-delete" class="filedelete_icon">
+                                            </label>
+                                        </div>
+                                        <div class="input_item">
+                                            <div class="input_lable">기타</div>
+                                            <label for="etc02" class="fileupload">
+                                                <img src="assets/images/icons/icon-file.svg" alt="icon-file" class="fileupload_icon">
+                                                <span class="fileupload_btn">파일선택</span>
+                                                <input type="file" id="etc02" accept="" hidden>
+                                                <img src="assets/images/icons/icon-delete-dark.svg" alt="icon-delete" class="filedelete_icon">
+                                            </label>
+                                        </div>
+                                        <div class="input_item">
+                                            <div class="input_lable">기타</div>
+                                            <label for="etc03" class="fileupload">
+                                                <img src="assets/images/icons/icon-file.svg" alt="icon-file" class="fileupload_icon">
+                                                <span class="fileupload_btn">파일선택</span>
+                                                <input type="file" id="etc03" accept="" hidden>
+                                                <img src="assets/images/icons/icon-delete-dark.svg" alt="icon-delete" class="filedelete_icon">
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="btn_wrap-end mt-6">
+                                    <button type="button" class="fill_btn">저장</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="tabs">
+                <div class="inner">
+                    <div class="tabs_content">
+                        <ul class="tabs_list">
+                            <li class="tab_item" data-tab="tab-1">상담정보</li>
+                            <li class="tab_item" data-tab="tab-2">추천리스트</li>
+                            <li class="tab_item current" data-tab="tab-3">매칭정보</li>
+                            <li class="tab_item" data-tab="tab-4">결재정보</li>
+                        </ul>
+                        <div id="tab-1" class="tabs_section">
+                            <div class="tabs_body">
+                                <div class="tabs_body-left w-5">
+                                    <h3 class="title">상담정보등록</h3>
+                                    <div class="consult">
+                                        <form name="consult" method="post">
+                                            <div class="tabs_form">
+                                                <div class="input_item">
+                                                    <p class="input_lable">상담방법</p>
+                                                    <div class="radio_wrap">
+                                                        <label for="tel" class="radio">
+                                                            <input type="radio" id="tel" name="userSex" checked>
+                                                            <span class="radio_txt">전화</span>
+                                                        </label>
+                                                        <label for="visit" class="radio">
+                                                            <input type="radio" id="visit" name="userSex">
+                                                            <span class="radio_txt">방문</span>
+                                                        </label>
+                                                        <label for="businesstrip" class="radio">
+                                                            <input type="radio" id="businesstrip" name="userSex">
+                                                            <span class="radio_txt">출장</span>
+                                                        </label>
+                                                        <label for="messenger" class="radio">
+                                                            <input type="radio" id="messenger" name="userSex">
+                                                            <span class="radio_txt">메신저</span>
+                                                        </label>
+                                                        <label for="etc" class="radio">
+                                                            <input type="radio" id="etc" name="userSex">
+                                                            <span class="radio_txt">기타</span>
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                                <div class="input_item tabs_input">
+                                                    <label for="name" class="input_lable">상담반응</label>
+                                                    <select name="" id="" class="select_box">
+                                                        <option value="">상</option>
+                                                        <option value="">즁</option>
+                                                        <option value="">하</option>
+                                                        <option value="">부재</option>
+                                                        <option value="">수신거부</option>
+                                                        <option value="">없는번호</option>
+                                                        <option value="">정지</option>
+                                                    </select>
+                                                </div>
+                                                <div class="input_item tabs_input">
+                                                    <label for="name" class="input_lable">상담일자</label>
+                                                    <input type="text" id="name" class="input">
+                                                </div>
+                                                <div class="input_item tabs_input">
+                                                    <label for="name" class="input_lable">상담결과</label>
+                                                    <select name="" id="" class="select_box">
+                                                        <option value="">상담완료</option>
+                                                        <option value="">방문예정</option>
+                                                        <option value="">계약완료</option>
+                                                        <option value="">재통화</option>
+                                                    </select>
+                                                </div>
+                                                <div class="input_item">
+                                                    <label for="story" class="input_lable">상담내용</label>
+                                                    <textarea id="story" name="story" class="textarea"></textarea>
+                                                </div>
+                                                <div class="btn_wrap-end">
+                                                    <button type="button" class="fill_btn">등록</button>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                                <div class="tabs_body-right w-8">
+                                    <div class="btn_group">
+                                        <button type="button" class="fill_btn">전체선택</button>
+                                        <button type="button" class="line_btn">삭제</button>
+                                    </div>
+                                    <div class="table">
+                                        <table class="table_content">
+                                            <colgroup>
+                                                <col width="10%">
+                                                <col width="">
+                                                <col width="15%">
+                                                <col width="22%">
+                                            </colgroup>
+                                            <thead class="table_head">
+                                                <tr>
+                                                    <th class="f_col">  
+                                                        <div class="table_check">
+                                                            <label class="check_wrap">
+                                                                <input type="checkbox" class="check_btn">
+                                                                <div class="checkmark"></div>
+                                                            </label>
+                                                            <span>번호</span>
+                                                        </div>
+                                                    </th>
+                                                    <th>상담내용</th>
+                                                    <th>등록자</th>
+                                                    <th>등록일</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody class="table_body">
+                                                <tr>
+                                                    <td class="f_col">
+                                                        <div class="table_check">
+                                                            <label class="check_wrap">
+                                                                <input type="checkbox" class="check_btn">
+                                                                <div class="checkmark"></div>
+                                                            </label>
+                                                            <span>10</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</td>
+                                                    <td>아무개</td>
+                                                    <td>2023.11.10 오후 3:15</td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="f_col">
+                                                        <div class="table_check">
+                                                            <label class="check_wrap">
+                                                                <input type="checkbox" class="check_btn">
+                                                                <div class="checkmark"></div>
+                                                            </label>
+                                                            <span>9</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</td>
+                                                    <td>아무개</td>
+                                                    <td>2023.11.10 오후 3:15</td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="f_col">
+                                                        <div class="table_check">
+                                                            <label class="check_wrap">
+                                                                <input type="checkbox" class="check_btn">
+                                                                <div class="checkmark"></div>
+                                                            </label>
+                                                            <span>8</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</td>
+                                                    <td>아무개</td>
+                                                    <td>2023.11.10 오후 3:15</td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="f_col">
+                                                        <div class="table_check">
+                                                            <label class="check_wrap">
+                                                                <input type="checkbox" class="check_btn">
+                                                                <div class="checkmark"></div>
+                                                            </label>
+                                                            <span>7</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</td>
+                                                    <td>아무개</td>
+                                                    <td>2023.11.10 오후 3:15</td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="f_col">
+                                                        <div class="table_check">
+                                                            <label class="check_wrap">
+                                                                <input type="checkbox" class="check_btn">
+                                                                <div class="checkmark"></div>
+                                                            </label>
+                                                            <span>6</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</td>
+                                                    <td>아무개</td>
+                                                    <td>2023.11.10 오후 3:15</td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="f_col">
+                                                        <div class="table_check">
+                                                            <label class="check_wrap">
+                                                                <input type="checkbox" class="check_btn">
+                                                                <div class="checkmark"></div>
+                                                            </label>
+                                                            <span>5</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</td>
+                                                    <td>아무개</td>
+                                                    <td>2023.11.10 오후 3:15</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    <div class="pagination">
+                                        <ul class="pagination_content">
+                                            <li><button class="pagination_btn prev_btn" title="previous page">&#10094;</button></li>
+                                            <li><button class="pagination_btn" title="first page - page 1">1</button></li>
+                                            <li><button class="pagination_btn" title="page 2">2</button></li>
+                                            <li><span>...</span></li>                                        
+                                            <li><button class="pagination_btn pagination_active" title="current page - page 9">9</button></li>
+                                            <li><button class="pagination_btn" title="page 10">10</button></li>
+                                            <li><button class="pagination_btn next_btn" title="next page">&#10095;</button></li>
+                                        </ul>
+                                    </div>
+                                </div>    
+                            </div>
+                        </div>
+                        <div id="tab-2" class="tabs_section">
+                            <div class="no_divide">
+                                <div class="no_divide_section">
+                                    <div class="tabs_body-top">
+                                        <div class="btn_group">
+                                            <button type="button" class="fill_btn">전체선택</button>
+                                            <button type="button" class="line_btn">삭제</button>
+                                            <button type="button" class="lineb_btn">매칭등록</button>
+                                        </div>
+                                        <div class="search">
+                                            <input class="input_search" type="search" placeholder="이름을 검색하세요">
+                                            <div class="search_btn-wrap">
+                                                <button type="button" class="search_btn">
+                                                    <svg viewBox="0 0 24 24" aria-hidden="true" class="search_icon">
+                                                        <g>
+                                                            <path
+                                                            d="M21.53 20.47l-3.66-3.66C19.195 15.24 20 13.214 20 11c0-4.97-4.03-9-9-9s-9 4.03-9 9 4.03 9 9 9c2.215 0 4.24-.804 5.808-2.13l3.66 3.66c.147.146.34.22.53.22s.385-.073.53-.22c.295-.293.295-.767.002-1.06zM3.5 11c0-4.135 3.365-7.5 7.5-7.5s7.5 3.365 7.5 7.5-3.365 7.5-7.5 7.5-7.5-3.365-7.5-7.5z"></path>
+                                                        </g>
+                                                    </svg>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="table">
+                                        <table class="table_content">
+                                            <colgroup>
+                                                <col width="10%">
+                                                <col width="">
+                                                <col width="">
+                                                <col width="">
+                                                <col width="">
+                                                <col width="">
+                                                <col width="">
+                                                <col width="">
+                                                <col width="8%">
+                                            </colgroup>
+                                            <thead class="table_head">
+                                                <tr>
+                                                    <th class="f_col">  
+                                                        <div class="table_check">
+                                                            <label class="check_wrap">
+                                                                <input type="checkbox" class="check_btn">
+                                                                <div class="checkmark"></div>
+                                                            </label>
+                                                            <span>번호</span>
+                                                        </div>
+                                                    </th>
+                                                    <th>남성회원</th>
+                                                    <th>수락</th>
+                                                    <th>소개</th>
+                                                    <th>여성회원</th>
+                                                    <th>수락</th>
+                                                    <th>소개</th>
+                                                    <th>등록일</th>
+                                                    <th>수정</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody class="table_body table_inselect">
+                                                <tr>
+                                                    <td class="f_col">
+                                                        <div class="table_check">
+                                                            <label class="check_wrap">
+                                                                <input type="checkbox" class="check_btn">
+                                                                <div class="checkmark"></div>
+                                                            </label>
+                                                            <span>10</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>아무개</td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                            <option value="">무시</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>아무개</td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                            <option value="">무시</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>2023.11.10 오후 3:15</td>
+                                                    <td>
+                                                        <button type="button" class="sm_btn">저장</button>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="f_col">
+                                                        <div class="table_check">
+                                                            <label class="check_wrap">
+                                                                <input type="checkbox" class="check_btn">
+                                                                <div class="checkmark"></div>
+                                                            </label>
+                                                            <span>10</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>아무개</td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                            <option value="">무시</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>아무개</td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                            <option value="">무시</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>2023.11.10 오후 3:15</td>
+                                                    <td>
+                                                        <button type="button" class="sm_btn">저장</button>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="f_col">
+                                                        <div class="table_check">
+                                                            <label class="check_wrap">
+                                                                <input type="checkbox" class="check_btn">
+                                                                <div class="checkmark"></div>
+                                                            </label>
+                                                            <span>10</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>아무개</td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                            <option value="">무시</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>아무개</td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                            <option value="">무시</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>2023.11.10 오후 3:15</td>
+                                                    <td>
+                                                        <button type="button" class="sm_btn">저장</button>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="f_col">
+                                                        <div class="table_check">
+                                                            <label class="check_wrap">
+                                                                <input type="checkbox" class="check_btn">
+                                                                <div class="checkmark"></div>
+                                                            </label>
+                                                            <span>10</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>아무개</td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                            <option value="">무시</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>아무개</td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                            <option value="">무시</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>2023.11.10 오후 3:15</td>
+                                                    <td>
+                                                        <button type="button" class="sm_btn">저장</button>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="f_col">
+                                                        <div class="table_check">
+                                                            <label class="check_wrap">
+                                                                <input type="checkbox" class="check_btn">
+                                                                <div class="checkmark"></div>
+                                                            </label>
+                                                            <span>10</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>아무개</td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                            <option value="">무시</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>아무개</td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                            <option value="">무시</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>2023.11.10 오후 3:15</td>
+                                                    <td>
+                                                        <button type="button" class="sm_btn">저장</button>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="f_col">
+                                                        <div class="table_check">
+                                                            <label class="check_wrap">
+                                                                <input type="checkbox" class="check_btn">
+                                                                <div class="checkmark"></div>
+                                                            </label>
+                                                            <span>10</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>아무개</td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                            <option value="">무시</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>아무개</td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                            <option value="">무시</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>2023.11.10 오후 3:15</td>
+                                                    <td>
+                                                        <button type="button" class="sm_btn">저장</button>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="f_col">
+                                                        <div class="table_check">
+                                                            <label class="check_wrap">
+                                                                <input type="checkbox" class="check_btn">
+                                                                <div class="checkmark"></div>
+                                                            </label>
+                                                            <span>10</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>아무개</td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                            <option value="">무시</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>아무개</td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                            <option value="">무시</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>2023.11.10 오후 3:15</td>
+                                                    <td>
+                                                        <button type="button" class="sm_btn">저장</button>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="f_col">
+                                                        <div class="table_check">
+                                                            <label class="check_wrap">
+                                                                <input type="checkbox" class="check_btn">
+                                                                <div class="checkmark"></div>
+                                                            </label>
+                                                            <span>10</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>아무개</td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                            <option value="">무시</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>아무개</td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                            <option value="">무시</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>2023.11.10 오후 3:15</td>
+                                                    <td>
+                                                        <button type="button" class="sm_btn">저장</button>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="f_col">
+                                                        <div class="table_check">
+                                                            <label class="check_wrap">
+                                                                <input type="checkbox" class="check_btn">
+                                                                <div class="checkmark"></div>
+                                                            </label>
+                                                            <span>10</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>아무개</td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                            <option value="">무시</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>아무개</td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                            <option value="">무시</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>
+                                                        <select name="" id="" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">O</option>
+                                                            <option value="">X</option>
+                                                        </select>
+                                                    </td>
+                                                    <td>2023.11.10 오후 3:15</td>
+                                                    <td>
+                                                        <button type="button" class="sm_btn">저장</button>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    <div class="pagination">
+                                        <ul class="pagination_content">
+                                            <li><button class="pagination_btn prev_btn" title="previous page">&#10094;</button></li>
+                                            <li><button class="pagination_btn" title="first page - page 1">1</button></li>
+                                            <li><button class="pagination_btn" title="page 2">2</button></li>
+                                            <li><span>...</span></li>                                        
+                                            <li><button class="pagination_btn pagination_active" title="current page - page 9">9</button></li>
+                                            <li><button class="pagination_btn" title="page 10">10</button></li>
+                                            <li><button class="pagination_btn next_btn" title="next page">&#10095;</button></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="border_t">
+                                    <div class="tabs_body">
+                                        <div class="tabs_body-left w-4">
+                                            <h3 class="title">신규등록</h3>
+                                            <div class="recommend">
+                                                <form name="recommend" method="post">
+                                                    <div class="tabs_form">
+                                                        <div class="tabs_tinput">
+                                                            <div class="input_item tabs_input">
+                                                                <label for="r-name" class="input_lable">이름</label>
+                                                                <input type="text" id="r-name" class="input">
+                                                            </div>
+                                                            <div class="input_item tabs_input">
+                                                                <label for="r-level" class="input_lable">레벨</label>
+                                                                <select name="r-level" id="r-level" class="select_box">
+                                                                    <option value="">선택</option>
+                                                                    <option value="">정회원</option>
+                                                                    <option value="">스페셜회원</option>
+                                                                    <option value="">준회원</option>
+                                                                    <option value="">배정회원</option>
+                                                                    <option value="">배정OUT</option>
+                                                                    <option value="">결번회원</option>
+                                                                    <option value="">성혼회원</option>
+                                                                    <option value="">가입불가능</option>
+                                                                    <option value="">블랙회원</option>
+                                                                    <option value="">탈퇴회원</option>
+                                                                </select>
+                                                            </div>
+                                                        </div>
+                                                        <div class="tabs_tinput">
+                                                            <div class="input_item tabs_input">
+                                                                <label for="r-career" class="input_lable">직업</label>
+                                                                <select name="r-career" id="r-career" class="select_box">
+                                                                    <option value="">선택</option>
+                                                                    <option value="">전문직(의료)</option>
+                                                                    <option value="">전문직(법률)</option>
+                                                                    <option value="">전문직(기타)</option>
+                                                                    <option value="">공무원</option>
+                                                                    <option value="">공기업</option>
+                                                                    <option value="">중소기업</option>
+                                                                    <option value="">교수</option>
+                                                                    <option value="">중고등교사</option>
+                                                                    <option value="">초등교사</option>
+                                                                    <option value="">유치원교사</option>
+                                                                    <option value="">문화예술</option>
+                                                                    <option value="">승무원</option>
+                                                                    <option value="">엔지니어</option>
+                                                                    <option value="">연구원</option>
+                                                                    <option value="">자영업</option>
+                                                                    <option value="">프리랜서</option>
+                                                                    <option value="">학생</option>
+                                                                    <option value="">기타</option>
+                                                                </select>
+                                                            </div>
+                                                            <div class="input_item tabs_input">
+                                                                <label for="r-religion" class="input_lable">종교</label>
+                                                                <select name="r-religion" id="r-religion" class="select_box">
+                                                                    <option value="">선택</option>
+                                                                    <option value="">기독교</option>
+                                                                    <option value="">불교</option>
+                                                                    <option value="">천주교</option>
+                                                                    <option value="">무교</option>
+                                                                    <option value="">기타</option>
+                                                                </select>
+                                                            </div>
+                                                        </div>
+                                                        <div class="tabs_tinput">
+                                                            <div class="input_item tabs_input">
+                                                                <label for="r-age" class="input_lable">나이</label>
+                                                                <div class="input_tlist">
+                                                                    <select name="r-age" id="r-age" class="select_box input_titem">
+                                                                        <option value="">From</option>
+                                                                        <option value="">1</option>
+                                                                        <option value="">2</option>
+                                                                        <option value="">3</option>
+                                                                        <option value="">4</option>
+                                                                    </select>
+                                                                    <select name="r-age-1" id="r-age-1" class="select_box input_titem">
+                                                                        <option value="">To</option>
+                                                                        <option value="">1</option>
+                                                                        <option value="">2</option>
+                                                                        <option value="">3</option>
+                                                                        <option value="">4</option>
+                                                                    </select>
+                                                                </div>
+                                                            </div>
+                                                            <div class="input_item tabs_input">
+                                                                <label for="r-someone" class="input_lable">매칭상대</label>
+                                                                <select name="r-someone" id="r-someone" class="select_box">
+                                                                    <option value="">선택</option>
+                                                                    <option value="">매칭중</option>
+                                                                    <option value="">단기보류</option>
+                                                                    <option value="">장기보류</option>
+                                                                    <option value="">교제</option>
+                                                                    <option value="">외부교재</option>
+                                                                    <option value="">성혼확정</option>
+                                                                    <option value="">외부성혼</option>
+                                                                    <option value="">탈퇴요청</option>
+                                                                </select>
+                                                            </div>
+                                                        </div>
+                                                        <div class="input_item tabs_sinput">
+                                                            <label for="r-fmember" class="input_lable">여성회원</label>
+                                                            <input type="text" id="r-fmember" class="input" disabled>
+                                                        </div>
+                                                        <div class="input_item tabs_sinput">
+                                                            <label for="r-fmember" class="input_lable">남성회원</label>
+                                                            <input type="text" id="r-fmember" class="input" disabled>
+                                                        </div>
+                                                        <div class="btn_wrap-end">
+                                                            <button type="button" class="fill_btn">검색</button>
+                                                        </div>
+                                                    </div>
+                                                </form>
+                                            </div>
+                                        </div>
+                                        <div class="tabs_body-right w-10">
+                                            <div class="table">
+                                                <table class="table_content">
+                                                    <colgroup>
+                                                        <col width="6%">
+                                                        <col width="6%">
+                                                        <col width="">
+                                                        <col width="5%">
+                                                        <col width="5%">
+                                                        <col width="">
+                                                        <col width="">
+                                                        <col width="">
+                                                        <col width="">
+                                                        <col width="">
+                                                        <col width="">
+                                                        <col width="">
+                                                        <col width="6%">
+                                                    </colgroup>
+                                                    <thead class="table_head">
+                                                        <tr>
+                                                            <th class="f_col">번호</th>
+                                                            <th>이름</th>
+                                                            <th>회원레벨</th>
+                                                            <th>성별</th>
+                                                            <th>결혼</th>
+                                                            <th>매칭상태</th>
+                                                            <th>직업</th>
+                                                            <th>학력</th>
+                                                            <th>지역</th>
+                                                            <th>매칭건수</th>
+                                                            <th>상담담당</th>
+                                                            <th>매칭담당</th>
+                                                            <th>적용</th>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody class="table_body table_inselect">
+                                                        <tr>
+                                                            <td class="f_col">10</td>
+                                                            <td>아무개</td>
+                                                            <td>스페셜회원</td>
+                                                            <td>여</td>
+                                                            <td>초혼</td>
+                                                            <td>매칭상태</td>
+                                                            <td>전문직(의료)</td>
+                                                            <td>대학원재학</td>
+                                                            <td>서울특별시</td>
+                                                            <td>1000</td>
+                                                            <td>아무개</td>
+                                                            <td>아무개</td>
+                                                            <td>
+                                                                <button type="button" class="sm_btn">저장</button>
+                                                            </td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                            <div class="pagination">
+                                                <ul class="pagination_content">
+                                                    <li><button class="pagination_btn prev_btn" title="previous page">&#10094;</button></li>
+                                                    <li><button class="pagination_btn" title="first page - page 1">1</button></li>
+                                                    <li><button class="pagination_btn" title="page 2">2</button></li>
+                                                    <li><span>...</span></li>                                        
+                                                    <li><button class="pagination_btn pagination_active" title="current page - page 9">9</button></li>
+                                                    <li><button class="pagination_btn" title="page 10">10</button></li>
+                                                    <li><button class="pagination_btn next_btn" title="next page">&#10095;</button></li>
+                                                </ul>
+                                            </div>
+                                        </div>    
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="tab-3" class="tabs_section current">
+                            <div class="tabs_body">
+                                <div class="tabs_body-left w-4">
+                                    <h3 class="title"><span class="title_name">아무개</span>회원의 매칭정보</h3>
+                                    <div class="matchinginfo">
+                                        <form name="matchinginfo" method="post">
+                                            <div class="tabs_form">
+                                                <div class="tabs_thrinput">
+                                                    <div class="input_item tabs_minput">
+                                                        <label for="mm-name" class="input_lable">남성회원</label>
+                                                        <input type="text" id="mm-name" class="input" placeholder="아무개" disabled>
+                                                    </div>
+                                                    <div class="input_item tabs_minput">
+                                                        <label for="mm-religion" class="input_lable">상담담당</label>
+                                                        <input type="text" id="mm-religion" class="input">
+                                                    </div>
+                                                    <div class="input_item tabs_minput">
+                                                        <label for="mm-matching" class="input_lable">매칭담당</label>
+                                                        <input type="text" id="mm-matching" class="input">
+                                                    </div>
+                                                </div>
+                                                <div class="tabs_thrinput">
+                                                    <div class="input_item tabs_minput">
+                                                        <label for="mf-name" class="input_lable">여성회원</label>
+                                                        <input type="text" id="mf-name" class="input" placeholder="아무개" disabled>
+                                                    </div>
+                                                    <div class="input_item tabs_minput">
+                                                        <label for="mf-religion" class="input_lable">상담담당</label>
+                                                        <input type="text" id="mf-religion" class="input">
+                                                    </div>
+                                                    <div class="input_item tabs_minput">
+                                                        <label for="mf-matching" class="input_lable">매칭담당</label>
+                                                        <input type="text" id="mf-matching" class="input">
+                                                    </div>
+                                                </div>
+                                                <div class="input_item tabs_sinput">
+                                                    <label for="m-mtdate" class="input_lable">미팅일자 및 시간</label>
+                                                    <input type="text" id="m-mtdate" class="input" placeholder="2023.11.10 오후 3:15" disabled>
+                                                </div>
+                                                <div class="input_item">
+                                                    <label for="m-mtplace" class="input_lable">미팅장소</label>
+                                                    <input type="text" id="m-mtplace" class="input">
+                                                </div>
+                                                <div class="input_item tabs_sinput">
+                                                    <label for="mm-satisfied" class="input_lable">남성회원만족도</label>
+                                                    <select name="mm-satisfied" id="mm-satisfied" class="select_box">
+                                                        <option value="">선택</option>
+                                                        <option value="">만족</option>
+                                                        <option value="">보통</option>
+                                                        <option value="">불만</option>
+                                                    </select>
+                                                </div>
+                                                <div class="input_item">
+                                                    <label for="mm-cmnts" class="input_lable">남성회원코멘트</label>
+                                                    <input type="text" id="mm-cmnts" class="input">
+                                                </div>
+                                                <div class="input_item tabs_sinput">
+                                                    <label for="mf-satisfied" class="input_lable">여성회원만족도</label>
+                                                    <select name="mf-satisfied" id="mf-satisfied" class="select_box">
+                                                        <option value="">선택</option>
+                                                        <option value="">만족</option>
+                                                        <option value="">보통</option>
+                                                        <option value="">불만</option>
+                                                    </select>
+                                                </div>
+                                                <div class="input_item">
+                                                    <label for="mf-cmnts" class="input_lable">여성회원코멘트</label>
+                                                    <input type="text" id="mf-cmnts" class="input">
+                                                </div>
+                                                <div class="input_item tabs_sinput">
+                                                    <label for="m-result" class="input_lable">미팅결과</label>
+                                                    <select name="m-result" id="m-result" class="select_box">
+                                                        <option value="">선택</option>
+                                                        <option value="">완료</option>
+                                                        <option value="">취소</option>
+                                                        <option value="">진행중</option>
+                                                        <option value="">완료(교제)</option>
+                                                    </select>
+                                                </div>
+                                                <div class="btn_wrap-end">
+                                                    <button type="button" class="fill_btn">저장</button>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                                <div class="tabs_body-right w-10">
+                                    <div class="tabs_body-top">
+                                        <div>
+                                            <button type="button" class="fill_btn">신규등록</button>
+                                        </div>
+                                        <div class="search">
+                                            <input class="input_search" type="search" placeholder="이름을 검색하세요">
+                                            <div class="search_btn-wrap">
+                                                <button type="button" class="search_btn">
+                                                    <svg viewBox="0 0 24 24" aria-hidden="true" class="search_icon">
+                                                        <g><path d="M21.53 20.47l-3.66-3.66C19.195 15.24 20 13.214 20 11c0-4.97-4.03-9-9-9s-9 4.03-9 9 4.03 9 9 9c2.215 0 4.24-.804 5.808-2.13l3.66 3.66c.147.146.34.22.53.22s.385-.073.53-.22c.295-.293.295-.767.002-1.06zM3.5 11c0-4.135 3.365-7.5 7.5-7.5s7.5 3.365 7.5 7.5-3.365 7.5-7.5 7.5-7.5-3.365-7.5-7.5z"></path></g>
+                                                    </svg>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="table">
+                                        <table class="table_content">
+                                            <colgroup>
+                                                <col width="6%">
+                                                <col width="8%">
+                                                <col width="6%">
+                                                <col width="8%">
+                                                <col width="6%">
+                                                <col width="">
+                                                <col width="">
+                                                <col width="8%">
+                                                <col width="18%">
+                                                <col width="6%">
+                                            </colgroup>
+                                            <thead class="table_head">
+                                                <tr>
+                                                    <th class="f_col">번호</th>
+                                                    <th>남성회원</th>
+                                                    <th>나이</th>
+                                                    <th>여성회원</th>
+                                                    <th>나이</th>
+                                                    <th>미팅장소</th>
+                                                    <th>미팅일자</th>
+                                                    <th>미팅결과</th>
+                                                    <th>등록일</th>
+                                                    <th>수정</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody class="table_body table_inselect">
+                                                <tr>
+                                                    <td class="f_col">10</td>
+                                                    <td>
+                                                        <div>
+                                                            <p>아무개</p>
+                                                            <p class="sm_txt"><span>&#91;상담&#93; </span>아무개</p>
+                                                            <p class="sm_txt"><span>&#91;매칭&#93; </span>아무개</p>
+                                                        </div>
+                                                    </td>
+                                                    <td>나이</td>
+                                                    <td>
+                                                        <div>
+                                                            <p>아무개</p>
+                                                            <p class="sm_txt"><span>&#91;상담&#93; </span>아무개</p>
+                                                            <p class="sm_txt"><span>&#91;매칭&#93; </span>아무개</p>
+                                                        </div>
+                                                    </td>
+                                                    <td>나이</td>
+                                                    <td>미팅장소미팅장소</td>
+                                                    <td>2023.11.10 오후 3:15</td>
+                                                    <td>완료(교재)</td>
+                                                    <td><input type="date" value="2023-11-10" class="input"></td>
+                                                    <td><button type="button" class="sm_btn">저장</button></td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    <div class="pagination">
+                                        <ul class="pagination_content">
+                                            <li><button class="pagination_btn prev_btn" title="previous page">&#10094;</button></li>
+                                            <li><button class="pagination_btn" title="first page - page 1">1</button></li>
+                                            <li><button class="pagination_btn" title="page 2">2</button></li>
+                                            <li><span>...</span></li>                                        
+                                            <li><button class="pagination_btn pagination_active" title="current page - page 9">9</button></li>
+                                            <li><button class="pagination_btn" title="page 10">10</button></li>
+                                            <li><button class="pagination_btn next_btn" title="next page">&#10095;</button></li>
+                                        </ul>
+                                    </div>
+                                </div>    
+                            </div>
+                        </div>
+                        <div id="tab-4" class="tabs_section">
+                            <div class="tabs_body">
+                                <div class="tabs_body-left w-5">
+                                    <h3 class="title">결제정보등록</h3>
+                                    <div class="payment">
+                                        <form name="payment" method="post">
+                                            <div class="tabs_form">
+                                                <div class="input_item tabs_sinput">
+                                                    <label for="p-info" class="input_lable">회원정보</label>
+                                                    <input type="text" id="p-info" class="input" placeholder="회원이름" disabled>
+                                                </div>
+                                                <div class="tabs_tinput">
+                                                    <div class="input_item tabs_input">
+                                                        <label for="p-registrar" class="input_lable">등록자</label>
+                                                        <input type="text" id="p-registrar" class="input">
+                                                    </div>
+                                                    <div class="input_item tabs_input">
+                                                        <label for="p-method" class="input_lable">결재수단</label>
+                                                        <select name="p-method" id="p-method" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">현금</option>
+                                                            <option value="">계좌입금</option>
+                                                            <option value="">카드</option>
+                                                            <option value="">기타</option>
+                                                        </select>
+                                                    </div>
+                                                </div>
+                                                <div class="tabs_tinput">
+                                                    <div class="input_item tabs_input">
+                                                        <label for="p-card" class="input_lable">카드사</label>
+                                                        <select name="p-card" id="p-card" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">롯데</option>
+                                                            <option value="">비씨</option>
+                                                            <option value="">삼성</option>
+                                                            <option value="">신한</option>
+                                                            <option value="">우리</option>
+                                                            <option value="">하나</option>
+                                                            <option value="">현대</option>
+                                                            <option value="">국민</option>
+                                                            <option value="">농협</option>
+                                                        </select>
+                                                    </div>
+                                                    <div class="input_item tabs_input">
+                                                        <label for="p-plan" class="input_lable">할부</label>
+                                                        <input type="text" id="p-plan" class="input">
+                                                    </div>
+                                                </div>
+                                                <div class="tabs_tinput">
+                                                    <div class="input_item tabs_input">
+                                                        <p class="input_lable">현금영수증</p>
+                                                        <div class="radio_wrap">
+                                                            <label for="cash-request" class="radio">
+                                                                <input type="radio" id="cash-request" name="cash-request" checked="">
+                                                                <span class="radio_txt">신청</span>
+                                                            </label>
+                                                            <label for="nocash-request" class="radio">
+                                                                <input type="radio" id="nocash-request" name="nocash-request">
+                                                                <span class="radio_txt">미신청</span>
+                                                            </label>
+                                                        </div>
+                                                    </div>
+                                                    <div class="input_item tabs_input">
+                                                        <label for="p-approval" class="input_lable">승인번호</label>
+                                                        <input type="text" id="p-approval" class="input">
+                                                    </div>
+                                                </div>
+                                                <div class="tabs_tinput">
+                                                    <div class="input_item tabs_input">
+                                                        <label for="p-sort" class="input_lable">매출구분</label>
+                                                        <select name="p-sort" id="p-sort" class="select_box">
+                                                            <option value="">선택</option>
+                                                            <option value="">가입매출</option>
+                                                            <option value="">재가입매출</option>
+                                                            <option value="">성혼매출</option>
+                                                        </select>
+                                                    </div>
+                                                    <div class="input_item tabs_input">
+                                                        <label for="p-amount" class="input_lable">결재금액</label>
+                                                        <input type="text" id="p-amount" class="input">
+                                                    </div>
+                                                </div>
+                                                <div class="tabs_tinput">
+                                                    <div class="input_item tabs_input">
+                                                        <label for="p-contractdate" class="input_lable">계약일</label>
+                                                        <input type="date" value="2023-11-10" class="input" id="p-contractdate">
+                                                    </div>
+                                                    <div class="input_item tabs_input">
+                                                        <label for="p-paymentdate" class="input_lable">결재일</label>
+                                                        <input type="date" value="2023-11-10" class="input" id="p-paymentdate">
+                                                    </div>
+                                                </div>
+                                                <div class="btn_wrap-end">
+                                                    <button type="button" class="fill_btn">저장</button>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                                <div class="tabs_body-right w-8">
+                                    <div class="btn_group">
+                                        <button type="button" class="fill_btn">전체선택</button>
+                                        <button type="button" class="line_btn">삭제</button>
+                                    </div>
+                                    <div class="table">
+                                        <table class="table_content">
+                                            <colgroup>
+                                                <col width="10%">
+                                                <col width="12%">
+                                                <col width="10%">
+                                                <col width="">
+                                                <col width="15%">
+                                                <col width="12%">
+                                                <col width="15%">
+                                            </colgroup>
+                                            <thead class="table_head">
+                                                <tr>
+                                                    <th class="f_col">  
+                                                        <div class="table_check">
+                                                            <label class="check_wrap">
+                                                                <input type="checkbox" class="check_btn">
+                                                                <div class="checkmark"></div>
+                                                            </label>
+                                                            <span>번호</span>
+                                                        </div>
+                                                    </th>
+                                                    <th>결재수단</th>
+                                                    <th>결제회사</th>
+                                                    <th>결제금액</th>
+                                                    <th>매출구분</th>
+                                                    <th>담당자</th>
+                                                    <th>결재일</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody class="table_body table_inselect">
+                                                <tr>
+                                                    <td class="f_col">
+                                                        <div class="table_check">
+                                                            <label class="check_wrap">
+                                                                <input type="checkbox" class="check_btn">
+                                                                <div class="checkmark"></div>
+                                                            </label>
+                                                            <span>10</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>계좌입금</td>
+                                                    <td>롯데</td>
+                                                    <td>100,000,000</td>
+                                                    <td>재가입매출</td>
+                                                    <td>아무개</td>
+                                                    <td>2023.11.10</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    <div class="pagination">
+                                        <ul class="pagination_content">
+                                            <li><button class="pagination_btn prev_btn" title="previous page">&#10094;</button></li>
+                                            <li><button class="pagination_btn" title="first page - page 1">1</button></li>
+                                            <li><button class="pagination_btn" title="page 2">2</button></li>
+                                            <li><span>...</span></li>                                        
+                                            <li><button class="pagination_btn pagination_active" title="current page - page 9">9</button></li>
+                                            <li><button class="pagination_btn" title="page 10">10</button></li>
+                                            <li><button class="pagination_btn next_btn" title="next page">&#10095;</button></li>
+                                        </ul>
+                                    </div>
+                                </div>    
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div class="inner">
+
+            </div>
+        </div>
+    </div>
+</body>
+<script type="text/javascript" src="assets/js/script.js"></script>   
+<script>
+    // tab
+    $(document).ready(function(){
+	
+	$('.tab_item').click(function(){
+		var tab_id = $(this).attr('data-tab');
+
+		$('.tab_item').removeClass('current');
+		$('.tabs_section').removeClass('current');
+
+		$(this).addClass('current');
+		$("#"+tab_id).addClass('current');
+	})
+
+})
+</script>
+</html>

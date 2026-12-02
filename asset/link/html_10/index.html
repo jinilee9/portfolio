@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="HandheldFriendly" content="true">
+    <meta name="apple-mobile-web-app-capable" content="yes">  
+    <title>SAMPLE ADMIN - 로그인</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#ffffff">
+
+    <link rel="stylesheet" type="text/css" href="assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/layout.css">
+
+    <script type="text/javascript" src="https://code.jquery.com/jquery-latest.min.js"></script>
+<style>.demo_bar{position:relative;z-index:999;display:flex;align-items:center;gap:6px;overflow-x:auto;background:#1A1A2E;color:#fff;padding:8px 20px;font-size:12px;font-family:"Noto Sans KR",sans-serif;white-space:nowrap}.demo_bar b{color:#A3A3AC;font-weight:500;margin-right:10px}.demo_bar a{padding:4px 10px;border-radius:20px;color:#ddd}.demo_bar a:hover{background:rgba(255,255,255,.12)}.demo_bar a.on{background:#fff;color:#100E7B;font-weight:700}.login_page .demo_bar{position:absolute;top:0;left:0;right:0}</style>
+</head>
+<body>
+    <div class="wrap login_page">
+<nav class="demo_bar" aria-label="데모 페이지 목록"><b>퍼블리싱 데모 · PC 1440px 기준 · 저장·검색 등 서버 기능은 동작하지 않습니다</b><a href="index.html" class="on">로그인</a><a href="status.html">이용자현황</a><a href="member.html">회원검색</a><a href="member-detail.html">회원 상세</a><a href="member-info.html">회원 세부정보</a><a href="profit.html">매출정보</a><a href="matching.html">매칭정보</a></nav>
+
+        <section class="login">
+            <div class="login_container">
+                <div class="login_inner">
+                    <h1 class="login_logo">
+                        <svg viewBox="0 0 240 60" width="180" role="img" aria-label="SAMPLE ADMIN"><rect x="2" y="12" width="36" height="36" rx="8" fill="none" stroke="#A3A3AC" stroke-width="3"/><path d="M12 38l8-16 8 16" fill="none" stroke="#fff" stroke-width="3"/><text x="50" y="40" fill="#fff" font-family="Noto Sans KR, sans-serif" font-size="20" font-weight="700" letter-spacing="2">SAMPLE ADMIN</text></svg>
+                    </h1>
+                    <form class="login_form" action="status.html" method="get">
+                        <input type="text" placeholder="ID" class="login_input">
+                        <input type="password" placeholder="PASSWORD" class="login_input">
+                        <button type="submit" class="login_btn">LOGIN</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

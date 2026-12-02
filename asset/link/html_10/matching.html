@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="HandheldFriendly" content="true">
+    <meta name="apple-mobile-web-app-capable" content="yes">  
+    <title>SAMPLE ADMIN - 매칭정보</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#ffffff">
+
+    <link rel="stylesheet" type="text/css" href="assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/layout.css">
+
+
+    <script type="text/javascript" src="https://code.jquery.com/jquery-latest.min.js"></script>
+<style>.demo_bar{position:relative;z-index:999;display:flex;align-items:center;gap:6px;overflow-x:auto;background:#1A1A2E;color:#fff;padding:8px 20px;font-size:12px;font-family:"Noto Sans KR",sans-serif;white-space:nowrap}.demo_bar b{color:#A3A3AC;font-weight:500;margin-right:10px}.demo_bar a{padding:4px 10px;border-radius:20px;color:#ddd}.demo_bar a:hover{background:rgba(255,255,255,.12)}.demo_bar a.on{background:#fff;color:#100E7B;font-weight:700}.login_page .demo_bar{position:absolute;top:0;left:0;right:0}</style>
+</head>
+<body>
+    <div class="wrap">
+<nav class="demo_bar" aria-label="데모 페이지 목록"><b>퍼블리싱 데모 · PC 1440px 기준 · 저장·검색 등 서버 기능은 동작하지 않습니다</b><a href="index.html">로그인</a><a href="status.html">이용자현황</a><a href="member.html">회원검색</a><a href="member-detail.html">회원 상세</a><a href="member-info.html">회원 세부정보</a><a href="profit.html">매출정보</a><a href="matching.html" class="on">매칭정보</a></nav>
+
+        <header class="header">
+            <div class="header_inner">
+                <nav class="header_nav">
+                    <h2 class="sr-only">Page Navigation</h2>
+                    <ul class="nav">
+                        <li class="nav_item">
+                            <a class="nav_link" href="status.html">이용자현황</a>
+                        </li>
+                        <li class="nav_item">
+                            <a class="nav_link" href="member.html">회원검색</a>
+                        </li>
+                        <li class="nav_item">
+                            <a class="nav_link" href="profit.html">매출정보</a>
+                        </li>
+                        <li class="nav_item">
+                            <a class="nav_link active" href="matching.html">매칭정보</a>
+                        </li>
+                    </ul>
+                    <a href="index.html" class="logout_btn">로그아웃</a>
+                </nav>
+            </div>
+        </header>
+        <div class="container">
+            <section class="management bg-white">
+                <div class="inner">
+                    <div class="management_content">
+                        <h2 class="title">매칭정보</h2>
+                        <form name="" method="post">
+                            <div class="input_wrap">
+                                <div class="input_list">
+                                    <div class="input_item">
+                                        <label for="level" class="input_lable">회원레벨</label>
+                                        <div class="input_item">
+                                            <select name="level" id="level" class="select_box">
+                                                <option value="">선택</option>
+                                                <option value="">정회원</option>
+                                                <option value="">스페셜회원</option>
+                                                <option value="">준회원</option>
+                                                <option value="">배정회원</option>
+                                                <option value="">배정OUT</option>
+                                                <option value="">결번회원</option>
+                                                <option value="">성혼회원</option>
+                                                <option value="">가입불가능</option>
+                                                <option value="">블랙회원</option>
+                                                <option value="">탈퇴회원</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="input_item">
+                                        <label for="num" class="input_lable">완료횟수</label>
+                                        <div class="input_tlist">
+                                            <input type="text" id="num01" class="input input_titem">
+                                            <input type="text" id="num01" class="input input_titem">
+                                        </div>
+                                    </div>
+                                    <div class="input_item col_3-2">
+                                        <label for="date" class="input_lable">만남일</label>
+                                        <div class="input_item-two">
+                                            <input type="date" id="date01" class="input">
+                                            <input type="date" id="date01" class="input">
+                                        </div>
+                                    </div>
+                                    <div class="input_item col_5-2">
+                                        <label for="registration" class="input_lable">등록일</label>
+                                        <div class="input_item-two">
+                                            <input type="date" id="registration01" class="input">
+                                            <input type="date" id="registration01" class="input">
+                                        </div>
+                                    </div>
+                                    <div class="input_item">
+                                        <label for="matching01" class="input_lable">매칭담당자</label>
+                                        <input type="text" id="matching01" class="input">
+                                    </div>
+                                    <div class="input_item">
+                                        <label for="result" class="input_lable">매칭결과</label>
+                                        <select name="result" id="result" class="select_box">
+                                            <option value="">선택</option>
+                                            <option value="">완료</option>
+                                            <option value="">연기</option>
+                                            <option value="">취소</option>
+                                            <option value="">진행중</option>
+                                            <option value="">완료(교제)</option>
+                                        </select>
+                                    </div>
+                                    <div class="input_item">
+                                        <label for="membername" class="input_lable">회원명</label>
+                                        <input type="text" id="membername" class="input">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="btn_wrap-end mt-2">
+                                <button type="button" class="fill_btn">검색</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+            <section class="no_tabs">
+                <div class="inner">
+                    <div class="no_tabs_content">
+                        <div class="no_tabs_section">
+                            <!-- <h2 class="title">나의 매출액</h2> -->
+                            <div class="amount">
+                                <div class="amount_box w-3n">
+                                    <div class="amount_item">
+                                        <div>완료</div>
+                                        <div><span class="amount_num">190,017,800</span> 건</div>
+                                    </div>
+                                </div>
+                                <div class="amount_box w-3n">
+                                    <div class="amount_item">
+                                        <div>연기</div>
+                                        <div><span class="amount_num">190,017,800</span> 건</div>
+                                    </div>
+                                </div>
+                                <div class="amount_box w-3n">
+                                    <div class="amount_item">
+                                        <div>취소</div>
+                                        <div><span class="amount_num">190,017,800</span> 건</div>
+                                    </div>
+                                </div>
+                                <div class="amount_box w-3n">
+                                    <div class="amount_item">
+                                        <div>진행중</div>
+                                        <div><span class="amount_num">190,017,800</span> 건</div>
+                                    </div>
+                                </div>
+                                <div class="amount_box w-3n">
+                                    <div class="amount_item">
+                                        <div>완료(교제)</div>
+                                        <div><span class="amount_num">190,017,800</span> 건</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="no_tabs_content">
+                        <div class="no_tabs_section">
+                            <div class="btn_group">
+                                <button type="button" class="fill_btn">전체선택</button>
+                                <button type="button" class="line_btn">삭제</button>
+                            </div>
+                            <div class="table">
+                                <table class="table_content">
+                                    <thead class="table_head">
+                                        <tr>
+                                            <th class="f_col">  
+                                                <div class="table_check">
+                                                    <label class="check_wrap">
+                                                        <input type="checkbox" class="check_btn">
+                                                        <div class="checkmark"></div>
+                                                    </label>
+                                                    <span>번호</span>
+                                                </div>
+                                            </th>
+                                            <th>남성</th>
+                                            <th>여성</th>
+                                            <th>미팅일</th>
+                                            <th>장소</th>
+                                            <th>매칭결과</th>
+                                            <th>등록일</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="table_body">
+                                        <tr>
+                                            <td class="f_col">
+                                                <div class="table_check">
+                                                    <label class="check_wrap">
+                                                        <input type="checkbox" class="check_btn">
+                                                        <div class="checkmark"></div>
+                                                    </label>
+                                                    <span>10</span>
+                                                </div>
+                                            </td>
+                                            <td>아무개</td>
+                                            <td>아무개</td>
+                                            <td>2023.11.10 오후 3:15</td>
+                                            <td>서울특별시 강남구 어쩌구어쩌구</td>
+                                            <td>완료(교제)</td>
+                                            <td>2023.11.10</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="pagination">
+                                <ul class="pagination_content">
+                                    <li><button class="pagination_btn prev_btn" title="previous page">&#10094;</button></li>
+                                    <li><button class="pagination_btn" title="first page - page 1">1</button></li>
+                                    <li><button class="pagination_btn" title="page 2">2</button></li>
+                                    <li><span>...</span></li>                                        
+                                    <li><button class="pagination_btn pagination_active" title="current page - page 9">9</button></li>
+                                    <li><button class="pagination_btn" title="page 10">10</button></li>
+                                    <li><button class="pagination_btn next_btn" title="next page">&#10095;</button></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    <script type="text/javascript" src="assets/js/script.js"></script>    
+</body>
+
+<script>
+    // tab
+    $(document).ready(function(){
+	
+	$('.tab_item').click(function(){
+		var tab_id = $(this).attr('data-tab');
+
+		$('.tab_item').removeClass('current');
+		$('.tabs_section').removeClass('current');
+
+		$(this).addClass('current');
+		$("#"+tab_id).addClass('current');
+	})
+
+})
+</script>
+<script>
+    //file upload
+    $(window).on('load', function() {
+        fileUpload();
+    })
+
+    function fileUpload() {
+        $(".fileupload input[type=file]").on("change", function() {
+            const fileName = $(this).val().split("\\").pop();
+            $(this).siblings(".fileupload_btn").text(fileName);
+        });
+    }
+</script>
+</html>
