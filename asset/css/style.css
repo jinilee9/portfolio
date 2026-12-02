@@ -1792,6 +1792,29 @@ strong{
 .ds .pf__content-about-desc + .pf__content-about-desc{margin-top:2rem}
 
 
+
+/* pf28 Design System - 모바일 보강 */
+.ds .ctl,.ds .inp,.ds .tabs span,.ds .btabs span{white-space:nowrap}
+.ds .two > *,.ds .grid > *{min-width:0}
+@media screen and (max-width:768px){
+  .ds .tabs,.ds .btabs{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .ds .tabs{gap:20px}
+  .ds .ds-grid-input{grid-template-columns:repeat(2,1fr)!important}
+  .ds .ds-grid-ctl{grid-template-columns:repeat(2,1fr)!important}
+  .ds .flow{align-items:stretch}
+  .ds .flow div{width:100%}
+  .ds .flow span{text-align:center}
+  .ds .mode{flex-direction:column;gap:14px}
+  .ds .radius{gap:16px}
+  .ds .type-row code{width:90px}
+  .ds .type-row{flex-wrap:wrap;gap:6px 12px}
+  .ds .type-row em{margin-left:0;width:100%}
+  .ds .space-row code{width:76px}
+}
+
+@media screen and (min-width:481px) and (max-width:768px){
+  .ds .swatches{grid-template-columns:repeat(5,1fr)}
+}
 /*effect*/
 .effect {
   -webkit-transition: all 0.2s ease;
