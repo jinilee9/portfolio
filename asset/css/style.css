@@ -1668,7 +1668,9 @@ strong{
 .ds .ds-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
 
 /* hero */
-.ds .ds-hero{width:100%;max-width:570px;margin:6rem auto 0;background:var(--ds-background);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:3.6rem;font-family:var(--ds-font)}
+.ds .pf__intro{overflow:hidden}
+.ds .pf__intro-img{padding:0 4rem}
+.ds .ds-hero{text-align:left;width:100%;max-width:570px;margin:6rem auto 0;background:var(--ds-background);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:3.6rem;font-family:var(--ds-font)}
 .ds .ds-hero-lbl{font-size:1.2rem;color:var(--ds-blue-100);letter-spacing:1px;margin:0 0 1rem;text-transform:uppercase}
 .ds .ds-hero-row{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-bottom:2.4rem}
 .ds .ds-hero-row:last-child{margin-bottom:0}
@@ -1845,6 +1847,9 @@ strong{
 }
 @media screen and (max-width:768px){
   .ds .ds-hero{margin-top:0;padding:2.4rem}
+  .ds .pf__intro-img{padding:0 2rem}
+  .ds .ds-hero-row{gap:.8rem}
+  .ds .ds-hero-sw{width:36px;height:36px}
   .ds .ds-hero .ds-input{width:140px}
   .ds .ds-swatches{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
   .ds .ds-swatch i{height:64px}
